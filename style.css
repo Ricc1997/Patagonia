@@ -653,3 +653,110 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .overnight-box.is-link:hover { transform: none; }
 }
+
+
+/* ---------- Sezione Documenti ---------- */
+.tab.tab-docs {
+  border-color: var(--border);
+  color: var(--text-soft);
+  border-style: dashed;
+}
+
+.tab.tab-docs.active {
+  background: var(--text-soft);
+  border-color: var(--text-soft);
+  border-style: solid;
+  color: #ffffff;
+}
+
+.doc-section { margin-top: 32px; }
+
+.doc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+
+.doc-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 17px 19px;
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  display: block;
+}
+
+.doc-card-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--accent-deep);
+  margin: 0 0 10px;
+  line-height: 1.25;
+}
+
+.doc-list {
+  margin: 0;
+  padding-left: 1.15em;
+  font-size: 0.87rem;
+  line-height: 1.55;
+  color: var(--text-soft);
+}
+
+.doc-list li { margin-bottom: 7px; }
+.doc-list li:last-child { margin-bottom: 0; }
+
+.doc-offline {
+  background: var(--sun-soft);
+  border-color: rgba(245, 166, 35, 0.35);
+}
+
+.doc-offline .doc-card-title { color: #b5791a; }
+
+/* contatti: bordo colorato per paese */
+.doc-contact { border-left: 5px solid var(--ar); }
+.doc-contact.c-CL { border-left-color: var(--cl); }
+.doc-contact.c-IT { border-left-color: var(--mint); }
+
+.doc-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--text-soft);
+}
+
+.doc-lines span:first-child { font-weight: 700; color: var(--text); }
+
+.doc-link { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+
+.doc-contact:hover,
+.doc-link:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lift);
+}
+
+.doc-desc {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--text-soft);
+}
+
+.doc-note {
+  margin: 26px 0 0;
+  padding: 14px 17px;
+  border-radius: var(--radius-md);
+  background: var(--surface-2);
+  border: 1px dashed var(--border);
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .doc-contact:hover,
+  .doc-link:hover { transform: none; }
+}

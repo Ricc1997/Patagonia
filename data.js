@@ -192,7 +192,7 @@ const TRIP = {
       tips: [
         {
           tipo: "avviso",
-          testo: "Il volo parte alle 4:45 del mattino da Aeroparque: significa lasciare l'alloggio a Buenos Aires intorno all'1:30 di notte. Organizzate il transfer la sera prima e verificate che la vostra sistemazione permetta il check-out notturno."
+          testo: "Il volo parte alle 4:45 del mattino da Aeroparque (orario cambiato dalla compagnia): significa lasciare l'alloggio a Buenos Aires intorno all'1:45 di notte. Organizzate il transfer la sera prima e verificate che la vostra sistemazione permetta il check-out notturno."
         },
         {
           tipo: "pratico",
@@ -558,4 +558,124 @@ const TRIP = {
       ]
     }
   ]
+};
+
+// ---------------------------------------------------------------------------
+// Sezione "Documenti": SOLO informazioni non sensibili.
+// Il sito è pubblico, quindi qui non vanno MAI numeri di passaporto, numeri di
+// polizza, codici di prenotazione o scansioni di documenti.
+// ---------------------------------------------------------------------------
+
+const DOCS = {
+  titolo: "Documenti utili",
+  intro: "Cosa portare, come averlo anche senza rete e chi chiamare se qualcosa va storto. I file veri (passaporti, polizza, biglietti) restano sul vostro Drive e sul telefono: qui c'è solo il promemoria.",
+
+  checklist: [
+    {
+      gruppo: "Identità",
+      voci: [
+        "Passaporto di entrambi — controllate la validità residua richiesta sulle schede di Viaggiare Sicuri qui sotto",
+        "Fotocopia cartacea del passaporto, tenuta in una borsa diversa dall'originale",
+        "Scansione del passaporto salvata offline sul telefono",
+        "Foto tessera di scorta (utile in caso di denuncia di smarrimento)"
+      ]
+    },
+    {
+      gruppo: "Assicurazione e salute",
+      voci: [
+        "Polizza di viaggio: numero di polizza e numero di assistenza 24h, salvati offline",
+        "Elenco di eventuali farmaci con il nome del principio attivo (i nomi commerciali cambiano)",
+        "Tessera sanitaria e gruppo sanguigno"
+      ]
+    },
+    {
+      gruppo: "Viaggio",
+      voci: [
+        "Carte d'imbarco dei 4 voli: Roma–Buenos Aires, Buenos Aires–El Calafate, Puerto Natales–Santiago, Santiago–Milano",
+        "Conferme dei 4 alloggi Airbnb (nell'app ogni giornata ha il link)",
+        "Ingresso a Torres del Paine comprato su pasesparques.cl — basta mostrarlo dal telefono",
+        "Biglietti bus: El Calafate–Puerto Natales e quelli per i parchi",
+        "Ingresso al Parque Nacional Los Glaciares per il Perito Moreno"
+      ]
+    },
+    {
+      gruppo: "Soldi",
+      voci: [
+        "Avvisate la banca delle date di viaggio, così le carte non vengono bloccate",
+        "Due carte diverse, tenute in posti diversi",
+        "Un po' di contanti in euro o dollari per i mercatini e le piccole spese"
+      ]
+    }
+  ],
+
+  offline: {
+    titolo: "Come averli davvero offline",
+    passi: [
+      "Google Drive: apri il file → i tre puntini → «Rendi disponibile offline». Va fatto file per file, e prima di partire.",
+      "Oppure scarica i PDF nell'app File dell'iPhone, dentro «Sul mio iPhone»: lì restano anche in modalità aereo.",
+      "Screenshot delle carte d'imbarco e degli ingressi ai parchi: la galleria foto è sempre disponibile, anche senza rete.",
+      "Una copia cartacea di passaporto e polizza, divisa tra le due valigie. Il telefono si scarica o si perde."
+    ]
+  },
+
+  contatti: [
+    {
+      nome: "Consolato Generale d'Italia — Buenos Aires",
+      paese: "AR",
+      righe: [
+        "Reconquista 572, C1003ABL Buenos Aires",
+        "Call center: 0800 345 5623 (8:00–12:00)",
+        "Emergenze: 011 15 4530 5629 — dall'Italia +54 911 4530 5629",
+        "Il numero di emergenza è attivo nel fine settimana, 9:00–21:00"
+      ],
+      url: "https://consbuenosaires.esteri.it/it/"
+    },
+    {
+      nome: "Ambasciata d'Italia — Santiago del Cile",
+      paese: "CL",
+      righe: [
+        "Clemente Fabres 1050, Providencia, Santiago",
+        "Centralino: +56 2 2470 8400",
+        "Emergenze: +56 9 7809 8998 — solo emergenze personali gravi, no pratiche consolari",
+        "Attivo dalla chiusura degli uffici alle 22:00 nei feriali; weekend e festivi 9:00–22:00",
+        "Fuori da quegli orari, gravi emergenze: +39 06 3691 2790",
+        "info.santiago@esteri.it · consolato.santiago@esteri.it"
+      ],
+      url: "https://ambsantiago.esteri.it/it/chi-siamo/numeri-di-emergenza/"
+    },
+    {
+      nome: "Unità di Crisi — Farnesina",
+      paese: "IT",
+      righe: [
+        "Sala operativa: +39 06 36225",
+        "unita.crisi@esteri.it"
+      ],
+      url: "https://www.dovesiamonelmondo.it/"
+    }
+  ],
+
+  link: [
+    {
+      nome: "Viaggiare Sicuri — Argentina",
+      desc: "Documenti d'ingresso, requisiti sanitari e numeri di emergenza locali. Da leggere prima di partire: è la fonte ufficiale e cambia nel tempo.",
+      url: "https://www.viaggiaresicuri.it/find-country/country/ARG"
+    },
+    {
+      nome: "Viaggiare Sicuri — Cile",
+      desc: "Stessa cosa per il Cile, incluso il passaggio di frontiera via terra.",
+      url: "https://www.viaggiaresicuri.it/find-country/country/CHL"
+    },
+    {
+      nome: "Dove Siamo nel Mondo",
+      desc: "Registrazione volontaria del viaggio presso la Farnesina: in caso di emergenza sanno che siete lì e dove. Gratuito, cinque minuti.",
+      url: "https://www.dovesiamonelmondo.it/"
+    },
+    {
+      nome: "SAG — cosa non si può portare in Cile",
+      desc: "Frutta, semi, carne e latticini sono vietati alla frontiera. Da guardare prima del bus del 31 dicembre.",
+      url: "https://www.sag.gob.cl/ambitos-de-accion/productos-de-origen-vegetal-yo-animal-artesanias-y-otros"
+    }
+  ],
+
+  nota: "I numeri di emergenza locali di Argentina e Cile non sono riportati qui perché non è stato possibile verificarli su una fonte ufficiale: li trovate aggiornati sulle schede di Viaggiare Sicuri."
 };

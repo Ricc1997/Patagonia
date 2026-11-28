@@ -46,7 +46,15 @@ function renderTabs() {
         </span>
       </button>`
     )
-    .join("");
+    .join("") + `
+      <button class="tab tab-docs" role="tab" data-index="${TRIP.days.length}" id="tab-${TRIP.days.length}"
+              aria-selected="false" aria-controls="day-panel" title="Documenti utili">
+        <span class="tab-flag" aria-hidden="true">📄</span>
+        <span class="tab-text">
+          <span class="tab-day">Utile</span>
+          <span class="tab-date">Documenti</span>
+        </span>
+      </button>`;
 }
 
 function activityHTML(a) {
@@ -78,6 +86,74 @@ function tipsHTML(tips) {
       <h3 class="tips-title">Consigli del giorno</h3>
       <div class="tips-grid">${items}</div>
     </section>`;
+}
+
+function renderDocs() {
+  const checklist = DOCS.checklist
+    .map(
+      g => `
+      <div class="doc-card">
+        <h4 class="doc-card-title">${g.gruppo}</h4>
+        <ul class="doc-list">${g.voci.map(v => `<li>${v}</li>`).join("")}</ul>
+      </div>`
+    )
+    .join("");
+
+  const offline = `
+    <div class="doc-card doc-offline">
+      <h4 class="doc-card-title">${DOCS.offline.titolo}</h4>
+      <ol class="doc-list">${DOCS.offline.passi.map(v => `<li>${v}</li>`).join("")}</ol>
+    </div>`;
+
+  const contatti = DOCS.contatti
+    .map(
+      c => `
+      <a class="doc-card doc-contact c-${c.paese}" href="${c.url}" target="_blank" rel="noopener">
+        <h4 class="doc-card-title">${c.nome}</h4>
+        <div class="doc-lines">${c.righe.map(r => `<span>${r}</span>`).join("")}</div>
+      </a>`
+    )
+    .join("");
+
+  const link = DOCS.link
+    .map(
+      l => `
+      <a class="doc-card doc-link" href="${l.url}" target="_blank" rel="noopener">
+        <h4 class="doc-card-title">${l.nome} ↗</h4>
+        <p class="doc-desc">${l.desc}</p>
+      </a>`
+    )
+    .join("");
+
+  document.getElementById("day-panel").innerHTML = `
+    <div class="panel">
+      <div class="panel-head">
+        <div class="panel-badge">📄</div>
+        <div>
+          <div class="panel-eyebrow"><span>Sempre a portata di mano</span></div>
+          <h2 class="panel-title">${DOCS.titolo}</h2>
+        </div>
+      </div>
+      <p class="panel-intro">${DOCS.intro}</p>
+
+      <h3 class="tips-title">Checklist</h3>
+      <div class="doc-grid">${checklist}${offline}</div>
+
+      <h3 class="tips-title doc-section">Chi chiamare</h3>
+      <div class="doc-grid">${contatti}</div>
+
+      <h3 class="tips-title doc-section">Link ufficiali</h3>
+      <div class="doc-grid">${link}</div>
+
+      <p class="doc-note">⚠️ ${DOCS.nota}</p>
+
+      <div class="panel-nav">
+        <button class="nav-btn" id="btn-prev">${TRIP.days[TRIP.days.length - 1].dateLabel} · ${TRIP.days[TRIP.days.length - 1].title}</button>
+        <button class="nav-btn" disabled>Fine</button>
+      </div>
+    </div>`;
+
+  document.getElementById("btn-prev").addEventListener("click", () => selectDay(TRIP.days.length - 1));
 }
 
 function renderPanel(i) {
@@ -152,12 +228,13 @@ function renderPanel(i) {
 }
 
 function selectDay(i) {
-  if (i < 0 || i >= TRIP.days.length) return;
+  if (i < 0 || i > TRIP.days.length) return;
   currentIndex = i;
-  const d = TRIP.days[i];
+  const isDocs = i === TRIP.days.length;
+  const d = isDocs ? null : TRIP.days[i];
 
   // ridipinge l'accento della pagina col colore del paese
-  document.body.dataset.country = d.country;
+  document.body.dataset.country = isDocs ? "AR" : d.country;
 
   document.querySelectorAll(".tab").forEach((t, idx) => {
     const active = idx === i;
@@ -169,8 +246,13 @@ function selectDay(i) {
   const activeTab = document.getElementById("tab-" + i);
   if (activeTab) activeTab.scrollIntoView({ block: "nearest", inline: "center" });
 
-  renderPanel(i);
-  history.replaceState(null, "", "#giorno-" + d.day);
+  if (isDocs) {
+    renderDocs();
+    history.replaceState(null, "", "#documenti");
+  } else {
+    renderPanel(i);
+    history.replaceState(null, "", "#giorno-" + d.day);
+  }
 }
 
 function setupTabs() {
@@ -208,6 +290,7 @@ function renderCountdown() {
 }
 
 function initialIndexFromHash() {
+  if ((location.hash || "").includes("documenti")) return TRIP.days.length;
   const match = (location.hash || "").match(/giorno-(\d+)/);
   if (!match) return 0;
   const idx = TRIP.days.findIndex(d => d.day === Number(match[1]));
