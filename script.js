@@ -136,6 +136,24 @@ function renderDocs() {
       </div>
       <p class="panel-intro">${DOCS.intro}</p>
 
+      <a class="drive-btn" href="${DOCS.drive.url}" target="_blank" rel="noopener">
+        <span class="drive-icon" aria-hidden="true">
+          <svg viewBox="0 0 87 80" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6.6 66.9 10.5 73.6a9 9 0 0 0 3.3 3.3L27.7 52.9H0a9 9 0 0 0 1.2 4.5z" fill="#0066da"/>
+            <path d="M43.5 27.1 29.7 3.3a9 9 0 0 0-3.3 3.3L1.2 50.2A9 9 0 0 0 0 54.7h27.7z" fill="#00ac47"/>
+            <path d="M73.2 76.9a9 9 0 0 0 3.3-3.3l1.6-2.8 7.8-13.5a9 9 0 0 0 1.2-4.5H59.3l5.9 11.6z" fill="#ea4335"/>
+            <path d="M43.5 27.1 57.3 3.3A8.9 8.9 0 0 0 53 2.2H34a9 9 0 0 0-4.3 1.1z" fill="#00832d"/>
+            <path d="M59.3 52.9H27.7L13.8 76.9a8.9 8.9 0 0 0 4.3 1.1h50.8a8.9 8.9 0 0 0 4.3-1.1z" fill="#2684fc"/>
+            <path d="M73.1 28.6 60.5 6.6a9 9 0 0 0-3.2-3.3L43.5 27.1l15.8 27.6h27.6a9 9 0 0 0-1.2-4.5z" fill="#ffba00"/>
+          </svg>
+        </span>
+        <span class="drive-body">
+          <span class="drive-name">${DOCS.drive.nome}</span>
+          <span class="drive-desc">${DOCS.drive.desc}</span>
+        </span>
+        <span class="drive-arrow" aria-hidden="true">↗</span>
+      </a>
+
       <h3 class="tips-title">Checklist</h3>
       <div class="doc-grid">${checklist}${offline}</div>
 

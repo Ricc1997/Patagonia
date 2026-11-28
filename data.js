@@ -570,6 +570,12 @@ const DOCS = {
   titolo: "Documenti utili",
   intro: "Cosa portare, come averlo anche senza rete e chi chiamare se qualcosa va storto. I file veri (passaporti, polizza, biglietti) restano sul vostro Drive e sul telefono: qui c'è solo il promemoria.",
 
+  drive: {
+    nome: "Cartella Drive del viaggio",
+    desc: "Passaporti, polizza e biglietti. Privata: si apre solo con i vostri account.",
+    url: "https://drive.google.com/drive/folders/1lcRHVWD64crH_emox1QsztaCWge5n8SB"
+  },
+
   checklist: [
     {
       gruppo: "Identità",
