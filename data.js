@@ -277,6 +277,11 @@ const TRIP = {
       title: "Puerto Natales",
       location: "El Calafate → Puerto Natales (Cile)",
       icon: "border",
+      bus: {
+        route: "El Calafate → Puerto Natales",
+        depart: "8:00 del 31 dicembre",
+        arrive: "13:30"
+      },
       overnight: "Puerto Natales (1)",
       stay: {
         nome: "Camera doppia con due letti",
@@ -284,7 +289,7 @@ const TRIP = {
         url: "https://www.airbnb.it/rooms/1237280199772270245",
         periodo: "31 dicembre → 2 gennaio · 2 notti"
       },
-      intro: "Trasferimento in bus (~6h, da acquistare in anticipo) con attraversamento della frontiera Argentina → Cile. È anche la sera di Capodanno.",
+      intro: "Bus alle 8:00 da El Calafate, arrivo a Puerto Natales alle 13:30, con attraversamento della frontiera Argentina → Cile. Il pomeriggio è libero per il paese, e la sera è Capodanno.",
       activities: [
         {
           title: "Passeggiata sul lungomare",
@@ -298,7 +303,7 @@ const TRIP = {
       tips: [
         {
           tipo: "avviso",
-          testo: "Verificate con largo anticipo il giorno esatto del bus El Calafate–Puerto Natales: almeno una compagnia indica corse regolari solo mercoledì, venerdì e domenica, e il 31 dicembre è un giovedì. Riconfermate la corsa (o cercate un altro operatore) prima di partire."
+          testo: "Bus confermato: partenza da El Calafate alle 8:00 del 31, arrivo a Puerto Natales alle 13:30. Al terminal presentatevi con un po' di anticipo e passaporto a portata di mano, perché alla frontiera si scende per i controlli e i tempi possono allungarsi."
         },
         {
           tipo: "avviso",

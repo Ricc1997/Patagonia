@@ -221,6 +221,14 @@ function renderPanel(i) {
        </div>`
     : "";
 
+  const bus = d.bus
+    ? `<div class="flight-box">
+         <span class="flight-route">🚌 ${d.bus.route}</span>
+         ${d.bus.carrier ? `<span class="sep">·</span><span>${d.bus.carrier}</span>` : ""}
+         <span class="sep">·</span><span>${d.bus.depart} → ${d.bus.arrive}</span>
+       </div>`
+    : "";
+
   const overnight = d.overnight
     ? (d.stay
         ? `<a class="overnight-box is-link" href="${d.stay.url}" target="_blank" rel="noopener">
@@ -236,7 +244,7 @@ function renderPanel(i) {
         : `<div class="overnight-box">🛏️ Notte a ${d.overnight}</div>`)
     : "";
 
-  const infoRow = flight || overnight ? `<div class="info-row">${flight}${overnight}</div>` : "";
+  const infoRow = flight || bus || overnight ? `<div class="info-row">${flight}${bus}${overnight}</div>` : "";
 
   const link = d.link
     ? `<a class="day-link" href="${d.link.url}" target="_blank" rel="noopener">🔗 ${d.link.label}</a>`
