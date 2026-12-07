@@ -17,6 +17,16 @@ const TIP_META = {
   pianoB:   { icona: "🌧️", etichetta: "Piano B" },
   avviso:   { icona: "⚠️", etichetta: "Attenzione" }
 };
+const FATTIBILE_META = {
+  si:    { icona: "✅", etichetta: "Ci sta" },
+  forse: { icona: "🤔", etichetta: "Da incastrare" },
+  no:    { icona: "❌", etichetta: "Non ci sta" }
+};
+
+function giuseppeFor(d) {
+  return (typeof GIUSEPPE !== "undefined" && GIUSEPPE[d.day]) || [];
+}
+
 const COUNTRY_NAMES = { AR: "Argentina", CL: "Cile" };
 
 let currentIndex = 0;
@@ -44,6 +54,7 @@ function renderTabs() {
           <span class="tab-day">Giorno ${d.day}</span>
           <span class="tab-date">${d.tabLabel}</span>
         </span>
+        ${giuseppeFor(d).length ? `<span class="tab-giuseppe" title="Ci sono consigli di Giuseppe">💬</span>` : ""}
       </button>`
     )
     .join("") + `
@@ -62,7 +73,8 @@ function activityHTML(a) {
     ? `<a class="activity-link" href="${a.link.url}" target="_blank" rel="noopener">🔗 ${a.link.label}</a>`
     : "";
   return `
-    <div class="activity">
+    <div class="activity${a.daGiuseppe ? " is-giuseppe" : ""}">
+      ${a.daGiuseppe ? `<div class="giuseppe-stamp">💬 Consiglio di Giuseppe</div>` : ""}
       <div class="activity-title">${a.title}</div>
       ${a.desc ? `<div class="activity-desc">${a.desc}</div>` : ""}
       ${link}
@@ -85,6 +97,30 @@ function tipsHTML(tips) {
     <section class="tips">
       <h3 class="tips-title">Consigli del giorno</h3>
       <div class="tips-grid">${items}</div>
+    </section>`;
+}
+
+function giuseppeHTML(list) {
+  if (!list.length) return "";
+  const items = list
+    .map(g => {
+      const f = FATTIBILE_META[g.fattibile] || FATTIBILE_META.forse;
+      return `
+      <div class="g-card f-${g.fattibile}">
+        <div class="g-head">
+          <span class="g-title">${g.titolo}</span>
+          <span class="g-badge"><span aria-hidden="true">${f.icona}</span> ${f.etichetta}</span>
+        </div>
+        <blockquote class="g-quote">“${g.citazione}”</blockquote>
+        <div class="g-note">${g.nota}</div>
+      </div>`;
+    })
+    .join("");
+  return `
+    <section class="giuseppe">
+      <h3 class="giuseppe-title"><span aria-hidden="true">💬</span> I consigli di Giuseppe</h3>
+      <p class="giuseppe-sub">Tra virgolette le sue parole, sotto cosa ci sta con i nostri giorni e orari.</p>
+      <div class="giuseppe-grid">${items}</div>
     </section>`;
 }
 
@@ -230,6 +266,7 @@ function renderPanel(i) {
       ${d.intro ? `<p class="panel-intro">${d.intro}</p>` : ""}
       ${link}
       ${activities}
+      ${giuseppeHTML(giuseppeFor(d))}
       ${tipsHTML(d.tips)}
       <div class="panel-nav">
         <button class="nav-btn" id="btn-prev" ${prev ? "" : "disabled"}>

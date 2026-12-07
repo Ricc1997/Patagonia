@@ -814,3 +814,127 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .drive-btn:hover { transform: none; }
 }
+
+/* ---------- I consigli di Giuseppe ----------
+   Colore tutto suo (rosa lampone), diverso da paesi e tipi di consiglio,
+   così si riconoscono a colpo d'occhio. */
+:root {
+  --giuseppe: #c2477f;
+  --giuseppe-deep: #962f5f;
+  --giuseppe-soft: #fdeef5;
+  --giuseppe-line: rgba(194, 71, 127, 0.3);
+}
+
+.giuseppe {
+  margin-top: 30px;
+  padding: 20px 18px 18px;
+  background: var(--giuseppe-soft);
+  border: 2px dashed var(--giuseppe-line);
+  border-radius: var(--radius-xl);
+}
+
+.giuseppe-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.15rem;
+  color: var(--giuseppe-deep);
+  margin: 0 0 4px;
+}
+
+.giuseppe-sub {
+  margin: 0 0 14px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.giuseppe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 12px;
+}
+
+.g-card {
+  background: var(--surface);
+  border: 1px solid var(--giuseppe-line);
+  border-left: 5px solid var(--giuseppe);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+}
+
+.g-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.g-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 0.98rem;
+  color: var(--giuseppe-deep);
+  line-height: 1.25;
+}
+
+.g-badge {
+  flex: 0 0 auto;
+  font-size: 0.66rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.g-card.f-si    .g-badge { background: #e3f5ec; color: #1f7a55; }
+.g-card.f-forse .g-badge { background: #fff1db; color: #a35a12; }
+.g-card.f-no    .g-badge { background: #eceff3; color: #5d6878; }
+.g-card.f-no { opacity: 0.82; }
+
+.g-quote {
+  margin: 0 0 8px;
+  padding: 0;
+  font-style: italic;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.g-note {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--text-soft);
+}
+
+/* tappe suggerite da Giuseppe dentro la griglia delle attività */
+.activity.is-giuseppe {
+  border: 2px solid var(--giuseppe-line);
+  background: linear-gradient(var(--giuseppe-soft), var(--surface) 60%);
+}
+
+.giuseppe-stamp {
+  display: inline-block;
+  margin-bottom: 7px;
+  font-size: 0.64rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--giuseppe-deep);
+}
+
+/* piccolo segnale sul tab dei giorni con consigli di Giuseppe */
+.tab .tab-giuseppe { font-size: 0.8rem; line-height: 1; margin-left: -2px; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --giuseppe: #ec8bb6;
+    --giuseppe-deep: #f4b3d0;
+    --giuseppe-soft: rgba(236, 139, 182, 0.1);
+    --giuseppe-line: rgba(236, 139, 182, 0.35);
+  }
+  :root:not([data-theme="light"]) .g-card.f-si    .g-badge { background: rgba(98, 201, 165, 0.18); color: #8fe0c3; }
+  :root:not([data-theme="light"]) .g-card.f-forse .g-badge { background: rgba(240, 164, 101, 0.18); color: #f5c08f; }
+  :root:not([data-theme="light"]) .g-card.f-no    .g-badge { background: rgba(170, 181, 196, 0.18); color: #c6cfdb; }
+}

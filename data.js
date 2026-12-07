@@ -3,6 +3,8 @@
 // Ogni giorno ha: country (AR/CL) per i colori e la bandiera, il volo o il
 // trasferimento, le tappe (activities) e i consigli del giorno (tips).
 // I tipi di tip sono: pratico, chicca, mangiare, pianoB, avviso.
+// I consigli dell'amico Giuseppe stanno a parte, nella costante GIUSEPPE in
+// fondo al file; le tappe suggerite da lui hanno daGiuseppe: true.
 
 const TRIP = {
   title: "Patagonia",
@@ -449,7 +451,7 @@ const TRIP = {
         { title: "Palacio La Moneda", desc: "Palazzo presidenziale." },
         { title: "Plaza de Armas", desc: "Il cuore di Santiago, a scacchiera, con parco verde centrale e architettura coloniale." },
         { title: "Cattedrale di Santiago", desc: "" },
-        { title: "Mercado Central", desc: "" },
+        { title: "Mercado Central", daGiuseppe: true, desc: "Il mercato del pesce sotto la grande struttura in ferro del 1872: turistico, ma secondo Giuseppe ci sta visitarlo. Il posto giusto per assaggiare ceviche e frutti di mare a pranzo; tenete d'occhio telefono e portafoglio." },
         { title: "Cerro Santa Lucía", desc: "Parco collinare nel bel mezzo del traffico metropolitano: scalinate, viuzze in pietra tra due forti, una chiesa, fontane, monumenti e punti panoramici sulla città e sulle Ande." },
         { title: "Cerro San Cristóbal", desc: "" },
         { title: "Barrio Lastarria / Bellavista", desc: "Quartiere bohémien con strade colorate, street art e locali." }
@@ -493,8 +495,20 @@ const TRIP = {
         periodo: "2 → 5 gennaio · 3 notti",
         note: "Self check-in con tastierino, portineria 24/7"
       },
-      intro: "Nessuna tappa fissata: la giornata giusta per una gita fuori città.",
-      activities: [],
+      intro: "Nessuna tappa fissata dal programma: la giornata giusta per una gita fuori città. Giuseppe propone una giornata tutta verso le Ande, vino di giorno e stelle di sera; Valparaíso resta l'alternativa.",
+      activities: [
+        {
+          title: "Viña Aquitania",
+          daGiuseppe: true,
+          desc: "Cantina a Peñalolén, con i vigneti attaccati alla Cordigliera, circa 40 minuti dal centro in taxi o Uber. Visite e degustazioni solo da lunedì a venerdì (10–18), su prenotazione: il 4 è l'unico giorno utile.",
+          link: { label: "aquitania.cl", url: "https://aquitania.cl" }
+        },
+        {
+          title: "Stelle nel Cajón del Maipo",
+          daGiuseppe: true,
+          desc: "Osservazione astronomica nella valle del Maipo, circa un'ora da Santiago. In estate i tour partono nel tardo pomeriggio o in serata e rientrano a notte fonda: si prenota con un operatore che fa anche il transfer."
+        }
+      ],
       tips: [
         {
           tipo: "avviso",
@@ -684,4 +698,153 @@ const DOCS = {
   ],
 
   nota: "I numeri di emergenza locali di Argentina e Cile non sono riportati qui perché non è stato possibile verificarli su una fonte ufficiale: li trovate aggiornati sulle schede di Viaggiare Sicuri."
+};
+
+// ---------------------------------------------------------------------------
+// I consigli di Giuseppe, giorno per giorno (la chiave è il numero del giorno).
+// citazione = le sue parole; nota = cosa abbiamo verificato su giorni e orari;
+// fattibile: "si" (ci sta), "forse" (da incastrare o da verificare), "no".
+// ---------------------------------------------------------------------------
+
+const GIUSEPPE = {
+  2: [
+    {
+      titolo: "El Hornero al Mercado San Telmo",
+      fattibile: "si",
+      citazione: "Alla empanaderia che sta dentro, vicino alle scalette. Carne salteña frita assurda.",
+      nota: "Il mercato è a due isolati da Plaza Dorrego ed è aperto anche la domenica: entrateci dopo la Feria, per il pranzo. Ordinate le empanadas salteñe fritte."
+    },
+    {
+      titolo: "Feria de Mataderos",
+      fattibile: "no",
+      citazione: "Se state il weekend e volete vedere un mercatino fico.",
+      nota: "A dicembre si tiene di domenica, quindi il 27 coinciderebbe. Però è all'estremo ovest della città, circa un'ora di viaggio, e si sovrappone alla Feria di San Telmo nel giorno dell'arrivo. Da tenere solo se saltate San Telmo."
+    }
+  ],
+  3: [
+    {
+      titolo: "Ciudad Cultural Konex: La Bomba de Tiempo",
+      fattibile: "forse",
+      citazione: "Ex oleificio trasformato in centro culturale all'aperto. Devi comprare i biglietti online per la serata del lunedì.",
+      nota: "La serata del lunedì è La Bomba de Tiempo, show di percussioni (dalle 19 circa, dura 3–4 ore). Il 28 è il vostro unico lunedì: può prendere il posto della \"cena tipica / tango\". Controllate sul programma del Konex che non ci sia la pausa per le feste e comprate online. Attenzione: all'1:45 si parte per l'aeroporto, quindi valigie pronte prima di uscire."
+    },
+    {
+      titolo: "Palacio Barolo di sera",
+      fattibile: "forse",
+      citazione: "La sera ti fanno salire sul faro panoramico. Roba Art Nouveau.",
+      nota: "È su Avenida de Mayo, proprio sul percorso di oggi verso il Congreso. Le visite guidate di giorno sono quotidiane; quella notturna con il faro parte verso le 22 e si scontra con il Konex e con la partenza notturna. Soluzione: visita di giorno oggi, oppure la notturna il 27 se avete ancora energie."
+    },
+    {
+      titolo: "Eterna Cadencia",
+      fattibile: "si",
+      citazione: "Per una pausa caffè, altra roba stile Manna totale.",
+      nota: "Libreria con caffè e cortile interno a Palermo, a un quarto d'ora di taxi dalla Recoleta: una buona pausa a metà giornata. Verificate l'orario prima di andare."
+    },
+    {
+      titolo: "Anchoita (e Anchoita Cava)",
+      fattibile: "no",
+      citazione: "Devi mangiare da Anchoita, tutta roba argentina top. Devi prenotareeee.",
+      nota: "Anchoita apre da martedì a sabato, dalle 20, ed è chiusa domenica e lunedì: con voi a Buenos Aires solo il 27 (domenica) e il 28 (lunedì) non c'è una sera utile. Il bar Anchoita Cava, lì accanto, potrebbe avere orari diversi: vale una telefonata (+54 11 4854-9334)."
+    },
+    {
+      titolo: "La Catedral Club",
+      fattibile: "no",
+      citazione: "Puoi mangiare e bere, ma anche fare lezioni di tango. Spizzati le foto.",
+      nota: "Le fonti che abbiamo trovato lo danno chiuso domenica e lunedì (apre da martedì, dalle 18:30), quindi la lezione di tango non ci sta. Se il sito ufficiale dice diversamente, è un'ottima alternativa per la serata del 28."
+    }
+  ],
+  6: [
+    {
+      titolo: "Muelle Histórico al tramonto",
+      fattibile: "si",
+      citazione: "È sì una cosa ovvia, ma se ci vai al tramonto beeeeh amico mio tanta roba.",
+      nota: "Il sole qui tramonta verso le 22: ci sta prima (o in mezzo) alla cena di Capodanno, e il molo è sul lungomare già in programma. Pinguini possibili ma rari; più facile vedere cormorani e cigni dal collo nero."
+    },
+    {
+      titolo: "Last Hope Distillery",
+      fattibile: "forse",
+      citazione: "Se non vi sopportate più, andate a bere tutto il gin del mondo. Stra raccomandato.",
+      nota: "È in centro (Esmeralda 882), ma gli orari non sono pubblicati e il 31 e l'1 sono giorni di festa. Telefonate (+56 9 7201 8585) per sapere se aprono: un aperitivo il 31 pomeriggio sarebbe l'ideale."
+    },
+    {
+      titolo: "Centolla da Santolla o La Disquería",
+      fattibile: "forse",
+      citazione: "Devi mangiare assolutamente il centolla, il granchio gigante. Stra dolce stra buono.",
+      nota: "Entrambi chiudono solo la domenica, ma per Capodanno gli orari possono cambiare: contattateli subito. Santolla non prende prenotazioni. Puntate sul 31, perché l'1 rientrate tardi da Torres del Paine e le cucine chiudono verso le 22:30."
+    },
+    {
+      titolo: "Mirador Dorotea",
+      fattibile: "no",
+      citazione: "Bello, ottimo panorama, ma devi camminare un poco per arrivarci.",
+      nota: "È a 10 km dalla città e servono circa 4 ore andata e ritorno più il transfer. Il 31 arrivate in bus, l'1 c'è Torres del Paine e il 2 volate alle 12: non resta mezza giornata libera."
+    }
+  ],
+  8: [
+    {
+      titolo: "Diana Restaurant",
+      fattibile: "forse",
+      citazione: "Posto fico dove mangiare. Non ti dico altro. Spizzatelo.",
+      nota: "È in Arturo Prat 435, a dieci minuti a piedi dall'alloggio: perfetto per la prima cena. Una fonte però lo segnala come chiuso definitivamente, quindi controllate Google Maps o Instagram prima di andare."
+    },
+    {
+      titolo: "La Piojera e il Terremoto",
+      fattibile: "forse",
+      citazione: "Ovviamente devi ordinare il Terremoto. Terremoto perché poi cammini come la torre di Pisa.",
+      nota: "Il locale storico è dietro il Mercado Central e il proprietario sta aprendo una nuova sede in un mall a Independencia (annunciata tra Natale e Pasqua). Prima di andare controllate quale sede è aperta, e la zona del mercato frequentatela di giorno."
+    },
+    {
+      titolo: "Cosa assaggiare in Cile",
+      fattibile: "si",
+      citazione: "Qua la ceviche spinge. Così come il pisco sour. Potrebbero piacervi come no le sopaipillas.",
+      nota: "Ceviche e pisco sour li trovate ovunque; le sopaipillas (frittelle di zucca) si comprano nei carretti di strada, spesso con il pebre sopra."
+    }
+  ],
+  9: [
+    {
+      titolo: "Persa Víctor Manuel",
+      fattibile: "forse",
+      citazione: "Mercato al coperto che vende di tutto: vintage, vinili, street art, musica, da mangiare. Ma apre solo il weekend.",
+      nota: "Oggi è domenica, l'unico giorno buono (sabato 2 arrivate nel pomeriggio). È nel Barrio Franklin, metro Franklin, una decina di minuti dal centro. La giornata però è già piena: andateci in mattinata appena apre il metro (9:00) e accorciate il giro dei monumenti."
+    },
+    {
+      titolo: "Bocanáriz",
+      fattibile: "si",
+      citazione: "Per bere e fare una buona degustazione.",
+      nota: "Wine bar in Lastarria 276, la domenica aperto 17:30–22: chiude bene il giro, che finisce proprio a Lastarria. Prenotate un tavolo."
+    },
+    {
+      titolo: "Chipe Libre",
+      fattibile: "no",
+      citazione: "Io quando vado mi fermo sempre da Chipe Libre. Bono.",
+      nota: "Il bar del pisco in Lastarria 282 risulta chiuso definitivamente. Il pisco sour lo bevete comunque da Bocanáriz, due porte più in là."
+    }
+  ],
+  10: [
+    {
+      titolo: "Viña Aquitania",
+      fattibile: "si",
+      citazione: "Stai dentro i vigneti attaccato alle montagne. Anche qui devi prenotare.",
+      nota: "Le visite si fanno solo dal lunedì al venerdì: oggi è l'unico giorno utile del viaggio. Prenotate il tour su aquitania.cl e andateci in mattinata o nel primo pomeriggio."
+    },
+    {
+      titolo: "Stelle nel Cajón del Maipo",
+      fattibile: "si",
+      citazione: "Dato che a Cecilia piacevano le stelle, vedi se fanno ancora osservazioni. Un'oretta da Santiago, molto fico.",
+      nota: "Si fanno ancora, e stasera la luna è quasi nuova: cielo buio. Abbinata alla cantina (è dalla stessa parte, verso le Ande) fa una giornata completa. Il volo del 5 parte alle 21, quindi potete rientrare tardi. Prenotate un tour con transfer."
+    }
+  ],
+  11: [
+    {
+      titolo: "Barrio Italia",
+      fattibile: "si",
+      citazione: "Se volete prendervela con calma, un pomeriggio Barrio Italia: case e bar carini.",
+      nota: "Ideale stamattina, prima dell'aeroporto: case basse, cortili con negozi di design e caffè, a pochi minuti di metro dal centro."
+    },
+    {
+      titolo: "Murales di San Miguel",
+      fattibile: "forse",
+      citazione: "In alternativa il quartiere San Miguel, pieno di murales molto fichi.",
+      nota: "È il Museo a Cielo Abierto, metro Departamental (linea 2), circa 20 minuti dal centro: alternativa a Barrio Italia, da fare di giorno. Si può fare anche sabato 2 pomeriggio, se arrivate presto."
+    }
+  ]
 };

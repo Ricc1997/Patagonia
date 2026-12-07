@@ -30,6 +30,7 @@ Nessun build step: è puro HTML/CSS/JS. Si può aprire `index.html` nel browser 
 - Un giorno alla volta: volo, alloggio, tappe in griglia e consigli, tutto a colpo d'occhio.
 - **Colori per paese**: celeste per l'Argentina 🇦🇷, rosso per il Cile 🇨🇱. Cambiando giorno si ritinge tutta la pagina. Il giorno della frontiera (31 dicembre) mostra le due bandiere.
 - **Consigli del giorno**: un blocco per giornata con schede colorate per tipo — 🧭 pratico, 💎 chicca, 🍽️ mangiare, 🌧️ piano B, ⚠️ attenzione (per le cose che se sbagliate rovinano la giornata).
+- **I consigli di Giuseppe** 💬: riquadro rosa a parte nei giorni in cui l'amico Giuseppe ha suggerito qualcosa, con le sue parole tra virgolette, una nota su giorni e orari e un'etichetta ✅ ci sta / 🤔 da incastrare / ❌ non ci sta. Le tappe proposte da lui hanno il timbro "Consiglio di Giuseppe" e i tab di quei giorni mostrano 💬. Si modificano nella costante `GIUSEPPE` in fondo a `data.js`.
 - **Alloggi cliccabili**: il riquadro "Notte a..." apre l'annuncio Airbnb e mostra quartiere, date del soggiorno e modalità di check-in.
 - Countdown alla partenza e nota sul fuso orario (−4h).
 - Navigazione con i pulsanti in fondo al pannello o con le **frecce ← → della tastiera**.
