@@ -5,7 +5,7 @@
 // I tipi di tip sono: pratico, chicca, mangiare, pianoB, avviso.
 // I consigli dell'amico Giuseppe stanno a parte, nella costante GIUSEPPE in
 // fondo al file; le tappe suggerite da lui hanno daGiuseppe: true.
-
+ 
 const TRIP = {
   title: "Patagonia",
   subtitle: "Buenos Aires · El Calafate · Puerto Natales · Santiago",
@@ -59,29 +59,25 @@ const TRIP = {
         url: "https://www.airbnb.it/rooms/813958140563470853",
         periodo: "27 → 29 dicembre · 2 notti"
       },
-      intro: "Atterraggio alle 8:45. Giornata per riprendersi dal lungo viaggio e primo assaggio della città.",
+      intro: "Atterraggio alle 8:45. Dopo il check-in, primo giro a piedi nel centro storico: Plaza de Mayo, poi la Feria di San Telmo e il tramonto a Puerto Madero.",
       activities: [
+        {
+          title: "Quartiere di Monserrat",
+          desc: "Plaza de Mayo: qui il 25 maggio 1810 ebbe luogo la Rivoluzione verso l'indipendenza; nel 1580 Juan de Garay rifondò qui la città. Ospita la Piramide de Mayo e il monumento equestre al Generale Belgrano. Luogo simbolo delle Madri dei Desaparecidos. Sulla piazza si affaccia la Casa Rosada (sede del governo). Sulla stessa piazza la Cattedrale Metropolitana, neoclassica, con dodici colonne come un tempio greco e la volta a 41 m (aperta nel weekend 9–19:30). Dalla piazza parte l'Avenida de Mayo, che porta al Congreso."
+        },
         {
           title: "Quartiere di San Telmo",
           desc: "Free walking tour (spesso la domenica, giorno della Feria settimanale con bancarelle di antiquariato, arte artigiana, marionette, t-shirt personalizzate e souvenir). Da vedere: la Casa Mínima (2,50 x 13 m, la casa più piccola della città), la scultura dedicata a Mafalda e la passeggiata dei cartoni animati argentini."
         },
         {
           title: "Quartiere di Puerto Madero",
-          desc: "Elegante e moderno, lungomare riqualificato, grattacieli di lusso, ristoranti esclusivi e l'iconico Puente de la Mujer (Santiago Calatrava). Ex zona portuale con architettura industriale in mattoni rossi mescolata allo stile contemporaneo: atmosfera tranquilla e sicura per passeggiare lungo il Rio de la Plata."
-        },
-        {
-          title: "Quartiere La Boca",
-          desc: "Prende il nome dalla foce (\"boca\") del Riachuelo. Case coloratissime, pavimenti a scacchi, profumo di asado, statue di Messi, Maradona e del Papa. Qui si trova lo stadio del Boca Juniors, \"La Bombonera\" (Estadio Alberto José Armando). El Caminito è la via più pittoresca, con i Conventijos (case dei poveri del porto) e la leggenda del tango omonimo."
+          desc: "Elegante e moderno, lungomare riqualificato, grattacieli di lusso, ristoranti esclusivi e l'iconico Puente de la Mujer (Santiago Calatrava). Ex zona portuale con architettura industriale in mattoni rossi mescolata allo stile contemporaneo: atmosfera tranquilla e sicura per passeggiare lungo il Rio de la Plata. Bello verso sera, per chiudere la giornata."
         }
       ],
       tips: [
         {
           tipo: "pratico",
-          testo: "Colpo di fortuna: il 27 è domenica, l'unico giorno della Feria di San Telmo in Plaza Dorrego (circa 10–16). Andateci verso le 10–10:30, prima che si affolli, magari dopo un riposo post-volo."
-        },
-        {
-          tipo: "avviso",
-          testo: "A La Boca restate nelle poche strade intorno a El Caminito: appena fuori da quell'area il quartiere è più povero e ci sono segnalazioni frequenti di piccoli furti. Niente borse o macchine fotografiche in vista, e meglio non andarci dopo il tramonto."
+          testo: "Colpo di fortuna: il 27 è domenica, l'unico giorno della Feria di San Telmo in Plaza Dorrego (circa 10–16). Le tre tappe sono in fila a piedi: Plaza de Mayo, poi giù per Calle Defensa fino a San Telmo (15 minuti), e Puerto Madero a un quarto d'ora a est. Puntate ad arrivare alla Feria entro le 13–13:30, prima che i banchi inizino a chiudere."
         },
         {
           tipo: "pratico",
@@ -90,6 +86,10 @@ const TRIP = {
         {
           tipo: "chicca",
           testo: "San Telmo è piena di piccole gallerie d'arte e negozi di antiquariato: perdetevi nelle traverse di Calle Defensa oltre la piazza principale, dove l'atmosfera è più autentica e i prezzi più onesti."
+        },
+        {
+          tipo: "pianoB",
+          testo: "Se il volo vi ha distrutto, tagliate Puerto Madero: è la tappa più facile da recuperare, e la sera si può tornare a cena in zona Recoleta, vicino all'alloggio."
         }
       ]
     },
@@ -98,7 +98,7 @@ const TRIP = {
       country: "AR",
       dateLabel: "lunedì 28 dicembre",
       tabLabel: "28 dic",
-      title: "Visita di Buenos Aires",
+      title: "La Boca e Teatro Colón",
       location: "Buenos Aires",
       icon: "city",
       overnight: "Buenos Aires (2)",
@@ -108,27 +108,23 @@ const TRIP = {
         url: "https://www.airbnb.it/rooms/813958140563470853",
         periodo: "27 → 29 dicembre · 2 notti"
       },
-      intro: "Giornata dedicata alla visita della città.",
+      intro: "Uber a La Boca per le 9:30 circa e giro del quartiere, alle 11 visita al museo e allo stadio della Bombonera (già prenotata), pomeriggio al Teatro Colón e poi merenda in un caffè storico.",
       activities: [
         {
-          title: "Quartiere di Monserrat",
-          desc: "Plaza de Mayo: qui il 25 maggio 1810 ebbe luogo la Rivoluzione verso l'indipendenza; nel 1580 Juan de Garay rifondò qui la città. Ospita la Piramide de Mayo e il monumento equestre al Generale Belgrano. Luogo simbolo delle Madri dei Desaparecidos. Sulla piazza si affaccia la Casa Rosada (sede del governo)."
+          title: "Quartiere La Boca · dalle 9:30",
+          desc: "Prende il nome dalla foce (\"boca\") del Riachuelo. Case coloratissime, pavimenti a scacchi, profumo di asado, statue di Messi, Maradona e del Papa. El Caminito è la via più pittoresca, con i Conventillos (case dei poveri del porto) e la leggenda del tango omonimo. Giro in mattinata, prima della visita allo stadio, quando le strade sono ancora tranquille; si può tornare al Caminito per il pranzo dopo lo stadio."
         },
         {
-          title: "Cattedrale Metropolitana",
-          desc: "Cattedrale neoclassica in Plaza de Mayo, dodici colonne come un tempio greco, cinque navate, volta a 41 m. Costruzione iniziata nel 1605, sette fasi fino a metà '800. Aperta lun–ven 8–19, weekend 9–19:30, con visite guidate."
+          title: "La Bombonera · ore 11",
+          desc: "Già prenotata, tappa fissa. Visita allo stadio del Boca Juniors (Estadio Alberto José Armando) e al Museo de la Pasión Boquense, accanto allo stadio: spalti, campo, spogliatoi e la storia del club, da Maradona a Riquelme."
         },
         {
-          title: "Plaza del Congreso",
-          desc: "Collegata a Plaza de Mayo dall'Avenida de Mayo. Ingresso libero al Parlamento, visite guidate gratuite ogni giorno 10:00–18:00 (durata 1h). Serve il passaporto."
+          title: "Teatro Colón",
+          desc: "Uno dei grandi teatri d'opera del mondo (1908), con un'acustica famosa. Visita guidata di circa 50 minuti tra il foyer, il Salón Dorado e la sala. Davanti c'è l'Avenida 9 de Julio, con l'Obelisco a due isolati."
         },
         {
-          title: "Avenida 9 de Julio & Obelisco",
-          desc: "Una delle strade più larghe al mondo (7 corsie). Verso sera si passeggia tra vetrine e ristoranti fino all'Obelisco (1936, alto 67,5 m). Il Teatro Colón offre visite guidate quotidiane in inglese."
-        },
-        {
-          title: "Quartiere La Recoleta",
-          desc: "Quartiere residenziale raffinato, dal convento dei Recoletos (ordine Francescano): Chiesa di Nostra Signora del Pilar e il Cimitero della Recoleta. Mercato di artigianato in Plaza Alvear e la scultura Floralis Genérica."
+          title: "Merenda in un caffè storico",
+          desc: "Dopo il Colón, una merenda all'argentina: café con leche e medialunas, o qualcosa con il dulce de leche. Il Café Tortoni (1858) su Avenida de Mayo è il più celebre dei \"bares notables\", a una ventina di minuti a piedi."
         },
         {
           title: "Serata: cena tipica / tango",
@@ -137,24 +133,24 @@ const TRIP = {
       ],
       tips: [
         {
-          tipo: "pratico",
-          testo: "È lunedì, ma le due tappe principali tengono: il Cimitero della Recoleta è aperto tutti i giorni dell'anno 9–17 (ingresso a pagamento per stranieri, indicativamente 15–18 USD)."
+          tipo: "avviso",
+          testo: "A La Boca restate nelle poche strade intorno a El Caminito e allo stadio, che sono a una decina di minuti a piedi l'uno dall'altro: appena fuori da quell'area il quartiere è più povero e ci sono segnalazioni frequenti di piccoli furti. Niente borse o macchine fotografiche in vista. Per andare e tornare usate taxi o Uber (circa 20–25 minuti da Recoleta)."
         },
         {
           tipo: "pratico",
-          testo: "Le visite guidate al Teatro Colón si fanno anche il lunedì, 10:00–16:45 con partenze ogni 15 minuti (in inglese alle 11, 12, 13 e 15). Prenotate online: costa circa 30 € a testa e i posti vanno a ruba."
+          testo: "Le visite guidate al Teatro Colón si fanno anche il lunedì, 10:00–16:45 con partenze ogni 15 minuti (in inglese alle 11, 12, 13 e 15). Prenotate online un turno verso le 14:30–15, così da La Boca c'è tempo per il pranzo: costa circa 30 € a testa e i posti vanno a ruba."
         },
         {
-          tipo: "chicca",
-          testo: "Lungo Avenida de Mayo, tra Plaza de Mayo e il Congreso, fermatevi al Café Tortoni (1858): uno dei \"bares notables\" della città, con un seminterrato dove si tengono spettacoli di tango e jazz."
+          tipo: "pratico",
+          testo: "La visita alla Bombonera è già prenotata per le 11: dopo il giro del quartiere, presentatevi all'ingresso del museo verso le 10:45 con il biglietto sul telefono. Per arrivare a La Boca alle 9:30 chiamate l'Uber da Recoleta verso le 9. Gli orari del museo possono cambiare nei giorni di partita o di eventi: ricontrollateli il giorno prima."
         },
         {
           tipo: "mangiare",
-          testo: "A due passi dal cimitero della Recoleta c'è La Biela, storico caffè-ristorante aperto dal 1850: perfetto per il pranzo o un caffè all'ombra dei ficus prima della Floralis Genérica."
+          testo: "Per la sera, sotto casa: La Biela, accanto al cimitero della Recoleta, è uno storico caffè-ristorante aperto dal 1850. Il cimitero chiude alle 17, ma la piazza e la Floralis Genérica si godono anche dopo."
         },
         {
           tipo: "pianoB",
-          testo: "Se piove, le Galerías Pacífico vicino all'Obelisco sono una galleria commerciale storica al coperto con affreschi notevoli sulla cupola: un buon rifugio in pieno centro."
+          testo: "Se piove, le Galerías Pacífico vicino all'Obelisco sono una galleria commerciale storica al coperto con affreschi notevoli sulla cupola: un buon rifugio a pochi minuti dal Colón."
         }
       ]
     },
@@ -277,11 +273,6 @@ const TRIP = {
       title: "Puerto Natales",
       location: "El Calafate → Puerto Natales (Cile)",
       icon: "border",
-      bus: {
-        route: "El Calafate → Puerto Natales",
-        depart: "8:00 del 31 dicembre",
-        arrive: "13:30"
-      },
       overnight: "Puerto Natales (1)",
       stay: {
         nome: "Camera doppia con due letti",
@@ -289,7 +280,7 @@ const TRIP = {
         url: "https://www.airbnb.it/rooms/1237280199772270245",
         periodo: "31 dicembre → 2 gennaio · 2 notti"
       },
-      intro: "Bus alle 8:00 da El Calafate, arrivo a Puerto Natales alle 13:30, con attraversamento della frontiera Argentina → Cile. Il pomeriggio è libero per il paese, e la sera è Capodanno.",
+      intro: "Trasferimento in bus (~6h, da acquistare in anticipo) con attraversamento della frontiera Argentina → Cile. È anche la sera di Capodanno.",
       activities: [
         {
           title: "Passeggiata sul lungomare",
@@ -303,7 +294,7 @@ const TRIP = {
       tips: [
         {
           tipo: "avviso",
-          testo: "Bus confermato: partenza da El Calafate alle 8:00 del 31, arrivo a Puerto Natales alle 13:30. Al terminal presentatevi con un po' di anticipo e passaporto a portata di mano, perché alla frontiera si scende per i controlli e i tempi possono allungarsi."
+          testo: "Verificate con largo anticipo il giorno esatto del bus El Calafate–Puerto Natales: almeno una compagnia indica corse regolari solo mercoledì, venerdì e domenica, e il 31 dicembre è un giovedì. Riconfermate la corsa (o cercate un altro operatore) prima di partire."
         },
         {
           tipo: "avviso",
@@ -438,8 +429,8 @@ const TRIP = {
       country: "CL",
       dateLabel: "domenica 3 gennaio",
       tabLabel: "3 gen",
-      title: "Santiago del Cile",
-      location: "Santiago",
+      title: "Valparaíso e Viña del Mar",
+      location: "Santiago → Valparaíso → Viña del Mar",
       icon: "city",
       overnight: "Santiago (2)",
       stay: {
@@ -449,7 +440,73 @@ const TRIP = {
         periodo: "2 → 5 gennaio · 3 notti",
         note: "Self check-in con tastierino, portineria 24/7"
       },
-      intro: "Visita completa della città.",
+      intro: "Gita in giornata sulla costa del Pacifico: Valparaíso, la città dei cerros colorati, e la vicina Viña del Mar, città giardino sul mare. Rientro a Santiago la sera.",
+      activities: [
+        {
+          title: "Bus Santiago → Valparaíso",
+          desc: "Circa 1h40–2h di bus (Turbus o Pullman) dal Terminal Alameda o dal Terminal Pajaritos, con corse molto frequenti. Comprate andata e ritorno: il rientro lo potete fare anche da Viña del Mar."
+        },
+        {
+          title: "Cerro Concepción e Cerro Alegre",
+          desc: "Il cuore di Valparaíso, patrimonio UNESCO: case di lamiera colorate, scalinate, murales ovunque e belvedere sulla baia come il Paseo Gervasoni e il Paseo Atkinson. Si sale con gli ascensores, le storiche funicolari (Ascensor Concepción o Reina Victoria)."
+        },
+        {
+          title: "La Sebastiana",
+          desc: "La casa di Pablo Neruda sul Cerro Bellavista, piena di oggetti strani e con una vista spettacolare sul porto. La domenica è aperta (chiude il lunedì): ottimo giorno per vederla."
+        },
+        {
+          title: "Plaza Sotomayor e Muelle Prat",
+          desc: "La piazza del porto con il monumento agli Eroi di Iquique e, a due passi, il molo da cui partono i giri in barca nella baia tra navi e leoni marini."
+        },
+        {
+          title: "Viña del Mar",
+          desc: "Da Valparaíso si arriva in 20–25 minuti con il Metro Valparaíso (treno costiero) o in micro. Da vedere: il Reloj de Flores, il lungomare con le spiagge, il Castillo Wulff sugli scogli e il Palacio Vergara nella Quinta Vergara."
+        }
+      ],
+      tips: [
+        {
+          tipo: "pratico",
+          testo: "È domenica e il metro di Santiago apre solo alle 9:00: se volete partire presto, prendete un taxi o un Uber fino al terminal dei bus. Partendo verso le 8:30–9 avete tutta la giornata sulla costa."
+        },
+        {
+          tipo: "avviso",
+          testo: "A Valparaíso restate sui cerros turistici (Concepción, Alegre, Bellavista) e nella zona del porto di giorno: la parte bassa intorno al terminal e alcune vie del Barrio Puerto sono segnalate per borseggi. Telefono in tasca e zaino davanti."
+        },
+        {
+          tipo: "pratico",
+          testo: "Sulla costa la mattina c'è spesso la nebbia (camanchaca) e fa molto più fresco che a Santiago: portate una felpa o un antivento, anche se a Santiago ci sono 30 gradi."
+        },
+        {
+          tipo: "mangiare",
+          testo: "A Valparaíso pranzo di pesce: ceviche, chupe de mariscos o empanadas di frutti di mare. Sul Cerro Concepción ci sono molti ristoranti con terrazza sulla baia, prenotate se potete."
+        },
+        {
+          tipo: "chicca",
+          testo: "La Valle di Casablanca, zona di cantine per i bianchi, è a metà strada lungo la Ruta 68: se un giorno tornerete in auto, è la tappa perfetta tra Santiago e la costa."
+        },
+        {
+          tipo: "pianoB",
+          testo: "Se siete stanchi, saltate Viña del Mar: Valparaíso da sola riempie bene la giornata, e il bus di ritorno parte direttamente da lì."
+        }
+      ]
+    },
+    {
+      day: 10,
+      country: "CL",
+      dateLabel: "lunedì 4 gennaio",
+      tabLabel: "4 gen",
+      title: "Santiago del Cile",
+      location: "Santiago",
+      icon: "city",
+      overnight: "Santiago (3)",
+      stay: {
+        nome: "Monolocale con terrazza",
+        zona: "Casco Histórico, vicino al Cerro Santa Lucía",
+        url: "https://www.airbnb.it/rooms/1528934932051358154",
+        periodo: "2 → 5 gennaio · 3 notti",
+        note: "Self check-in con tastierino, portineria 24/7"
+      },
+      intro: "Visita completa della città (spostata dal 3, giorno della gita sulla costa). La sera, se ve la sentite, le stelle nel Cajón del Maipo.",
       activities: [
         { title: "Chiesa di San Francesco", desc: "" },
         { title: "Fermata metro Universidad de Chile", desc: "Street art nella metropolitana." },
@@ -459,12 +516,17 @@ const TRIP = {
         { title: "Mercado Central", daGiuseppe: true, desc: "Il mercato del pesce sotto la grande struttura in ferro del 1872: turistico, ma secondo Giuseppe ci sta visitarlo. Il posto giusto per assaggiare ceviche e frutti di mare a pranzo; tenete d'occhio telefono e portafoglio." },
         { title: "Cerro Santa Lucía", desc: "Parco collinare nel bel mezzo del traffico metropolitano: scalinate, viuzze in pietra tra due forti, una chiesa, fontane, monumenti e punti panoramici sulla città e sulle Ande." },
         { title: "Cerro San Cristóbal", desc: "" },
-        { title: "Barrio Lastarria / Bellavista", desc: "Quartiere bohémien con strade colorate, street art e locali." }
+        { title: "Barrio Lastarria / Bellavista", desc: "Quartiere bohémien con strade colorate, street art e locali." },
+        {
+          title: "Stelle nel Cajón del Maipo",
+          daGiuseppe: true,
+          desc: "Osservazione astronomica nella valle del Maipo, circa un'ora da Santiago. In estate i tour partono nel tardo pomeriggio o in serata e rientrano a notte fonda: si prenota con un operatore che fa anche il transfer. Facoltativa, dopo il giro in città."
+        }
       ],
       tips: [
         {
-          tipo: "pratico",
-          testo: "È domenica e il metro apre più tardi: la Linea 1, quella del centro storico, parte solo dalle 9:00. Regolate la sveglia di conseguenza, non c'è modo di anticipare."
+          tipo: "avviso",
+          testo: "È lunedì e molti musei di Santiago chiudono proprio quel giorno (il Museo de la Memoria è confermato chiuso il lunedì). Il giro di oggi è quasi tutto all'aperto, quindi regge; i musei, se vi interessano, si recuperano martedì 5."
         },
         {
           tipo: "pratico",
@@ -480,60 +542,7 @@ const TRIP = {
         },
         {
           tipo: "pianoB",
-          testo: "La domenica il Cerro San Cristóbal è pieno di santiaghini: se c'è troppa fila alla funicolare, ripiegate sul più piccolo Cerro Santa Lucía, di solito più tranquillo e con una vista comunque bella."
-        }
-      ]
-    },
-    {
-      day: 10,
-      country: "CL",
-      dateLabel: "lunedì 4 gennaio",
-      tabLabel: "4 gen",
-      title: "Giornata libera",
-      location: "Santiago e dintorni",
-      icon: "city",
-      overnight: "Santiago (3)",
-      stay: {
-        nome: "Monolocale con terrazza",
-        zona: "Casco Histórico, vicino al Cerro Santa Lucía",
-        url: "https://www.airbnb.it/rooms/1528934932051358154",
-        periodo: "2 → 5 gennaio · 3 notti",
-        note: "Self check-in con tastierino, portineria 24/7"
-      },
-      intro: "Nessuna tappa fissata dal programma: la giornata giusta per una gita fuori città. Giuseppe propone una giornata tutta verso le Ande, vino di giorno e stelle di sera; Valparaíso resta l'alternativa.",
-      activities: [
-        {
-          title: "Viña Aquitania",
-          daGiuseppe: true,
-          desc: "Cantina a Peñalolén, con i vigneti attaccati alla Cordigliera, circa 40 minuti dal centro in taxi o Uber. Visite e degustazioni solo da lunedì a venerdì (10–18), su prenotazione: il 4 è l'unico giorno utile.",
-          link: { label: "aquitania.cl", url: "https://aquitania.cl" }
-        },
-        {
-          title: "Stelle nel Cajón del Maipo",
-          daGiuseppe: true,
-          desc: "Osservazione astronomica nella valle del Maipo, circa un'ora da Santiago. In estate i tour partono nel tardo pomeriggio o in serata e rientrano a notte fonda: si prenota con un operatore che fa anche il transfer."
-        }
-      ],
-      tips: [
-        {
-          tipo: "avviso",
-          testo: "È lunedì e molti musei di Santiago chiudono proprio quel giorno (il Museo de la Memoria è confermato chiuso il lunedì). Conviene dedicare la giornata a una gita fuori città e lasciare i musei al 5."
-        },
-        {
-          tipo: "chicca",
-          testo: "Valparaíso: bus diretti Turbus dal Terminal Pajaritos, circa 1h40 e corse anche ogni 20 minuti. Partendo presto vedete Valparaíso e Viña del Mar e rientrate in giornata senza affanno."
-        },
-        {
-          tipo: "chicca",
-          testo: "La Valle di Casablanca, zona di cantine, è a circa 75 km lungo la stessa Ruta 68 che porta a Valparaíso: si può abbinare come tappa all'andata o al ritorno dalla costa."
-        },
-        {
-          tipo: "chicca",
-          testo: "Alternativa in montagna: il Cajón del Maipo verso le Ande, con base a San José de Maipo e due mete classiche, l'Embalse El Yeso e il Monumento Natural El Morado. Richiede l'intera giornata, meglio con un tour organizzato."
-        },
-        {
-          tipo: "pianoB",
-          testo: "Se il tempo è incerto o non avete voglia di spostarvi, il Barrio Lastarria tra caffè, librerie e gallerie regge benissimo una giornata senza programma."
+          testo: "Controllate l'orario della funicolare del Cerro San Cristóbal, che il lunedì può aprire più tardi: se è chiusa o c'è troppa fila, ripiegate sul Cerro Santa Lucía, più piccolo ma con una vista comunque bella."
         }
       ]
     },
@@ -551,12 +560,19 @@ const TRIP = {
         arrive: "18:25 del 6 gennaio"
       },
       overnight: null,
-      intro: "Mattinata e primo pomeriggio liberi, poi volo di rientro. Arrivo a Milano il 6 gennaio.",
-      activities: [],
+      intro: "Mattinata e primo pomeriggio liberi, poi volo di rientro. Arrivo a Milano il 6 gennaio. È martedì: la mattina giusta per la cantina tra i vigneti e le Ande.",
+      activities: [
+        {
+          title: "Viña Aquitania",
+          daGiuseppe: true,
+          desc: "Cantina a Peñalolén, con i vigneti attaccati alla Cordigliera, circa 40 minuti dal centro in taxi o Uber. Visite e degustazioni solo da lunedì a venerdì (10–18), su prenotazione: prendete un turno in mattinata, così nel primo pomeriggio siete liberi per l'aeroporto.",
+          link: { label: "aquitania.cl", url: "https://aquitania.cl" }
+        }
+      ],
       tips: [
         {
           tipo: "pratico",
-          testo: "È martedì: i musei chiusi il lunedì riaprono. Se avete rinunciato al Museo de la Memoria o al Museo Chileno de Arte Precolombino, questa è la mattina per recuperarli."
+          testo: "È martedì: i musei chiusi il lunedì riaprono. Se preferite il Museo de la Memoria o il Museo Chileno de Arte Precolombino alla cantina, questa è la mattina per recuperarli."
         },
         {
           tipo: "pratico",
@@ -578,23 +594,23 @@ const TRIP = {
     }
   ]
 };
-
+ 
 // ---------------------------------------------------------------------------
 // Sezione "Documenti": SOLO informazioni non sensibili.
 // Il sito è pubblico, quindi qui non vanno MAI numeri di passaporto, numeri di
 // polizza, codici di prenotazione o scansioni di documenti.
 // ---------------------------------------------------------------------------
-
+ 
 const DOCS = {
   titolo: "Documenti utili",
   intro: "Cosa portare, come averlo anche senza rete e chi chiamare se qualcosa va storto. I file veri (passaporti, polizza, biglietti) restano sul vostro Drive e sul telefono: qui c'è solo il promemoria.",
-
+ 
   drive: {
     nome: "Cartella Drive del viaggio",
     desc: "Passaporti, polizza e biglietti. Privata: si apre solo con i vostri account.",
     url: "https://drive.google.com/drive/folders/1lcRHVWD64crH_emox1QsztaCWge5n8SB"
   },
-
+ 
   checklist: [
     {
       gruppo: "Identità",
@@ -632,7 +648,7 @@ const DOCS = {
       ]
     }
   ],
-
+ 
   offline: {
     titolo: "Come averli davvero offline",
     passi: [
@@ -642,7 +658,7 @@ const DOCS = {
       "Una copia cartacea di passaporto e polizza, divisa tra le due valigie. Il telefono si scarica o si perde."
     ]
   },
-
+ 
   contatti: [
     {
       nome: "Consolato Generale d'Italia — Buenos Aires",
@@ -678,7 +694,7 @@ const DOCS = {
       url: "https://www.dovesiamonelmondo.it/"
     }
   ],
-
+ 
   link: [
     {
       nome: "Viaggiare Sicuri — Argentina",
@@ -701,16 +717,16 @@ const DOCS = {
       url: "https://www.sag.gob.cl/ambitos-de-accion/productos-de-origen-vegetal-yo-animal-artesanias-y-otros"
     }
   ],
-
+ 
   nota: "I numeri di emergenza locali di Argentina e Cile non sono riportati qui perché non è stato possibile verificarli su una fonte ufficiale: li trovate aggiornati sulle schede di Viaggiare Sicuri."
 };
-
+ 
 // ---------------------------------------------------------------------------
 // I consigli di Giuseppe, giorno per giorno (la chiave è il numero del giorno).
 // citazione = le sue parole; nota = cosa abbiamo verificato su giorni e orari;
 // fattibile: "si" (ci sta), "forse" (da incastrare o da verificare), "no".
 // ---------------------------------------------------------------------------
-
+ 
 const GIUSEPPE = {
   2: [
     {
@@ -737,13 +753,13 @@ const GIUSEPPE = {
       titolo: "Palacio Barolo di sera",
       fattibile: "forse",
       citazione: "La sera ti fanno salire sul faro panoramico. Roba Art Nouveau.",
-      nota: "È su Avenida de Mayo, proprio sul percorso di oggi verso il Congreso. Le visite guidate di giorno sono quotidiane; quella notturna con il faro parte verso le 22 e si scontra con il Konex e con la partenza notturna. Soluzione: visita di giorno oggi, oppure la notturna il 27 se avete ancora energie."
+      nota: "È su Avenida de Mayo, a pochi minuti da Plaza de Mayo, dove passate il 27. Le visite guidate di giorno sono quotidiane; quella notturna con il faro parte verso le 22 e si scontra con il Konex e con la partenza notturna. Soluzione: la notturna il 27 se avete ancora energie, oppure una visita di giorno oggi tra il Colón e la merenda al Tortoni, che è sulla stessa via."
     },
     {
       titolo: "Eterna Cadencia",
-      fattibile: "si",
+      fattibile: "forse",
       citazione: "Per una pausa caffè, altra roba stile Manna totale.",
-      nota: "Libreria con caffè e cortile interno a Palermo, a un quarto d'ora di taxi dalla Recoleta: una buona pausa a metà giornata. Verificate l'orario prima di andare."
+      nota: "Libreria con caffè e cortile interno a Palermo, a un quarto d'ora di taxi dalla Recoleta. Oggi è dall'altra parte rispetto a La Boca e al Colón: può essere un'alternativa per la merenda, se preferite la calma al caffè storico. Verificate l'orario prima di andare."
     },
     {
       titolo: "Anchoita (e Anchoita Cava)",
@@ -807,15 +823,15 @@ const GIUSEPPE = {
   9: [
     {
       titolo: "Persa Víctor Manuel",
-      fattibile: "forse",
+      fattibile: "no",
       citazione: "Mercato al coperto che vende di tutto: vintage, vinili, street art, musica, da mangiare. Ma apre solo il weekend.",
-      nota: "Oggi è domenica, l'unico giorno buono (sabato 2 arrivate nel pomeriggio). È nel Barrio Franklin, metro Franklin, una decina di minuti dal centro. La giornata però è già piena: andateci in mattinata appena apre il metro (9:00) e accorciate il giro dei monumenti."
+      nota: "Apre solo il weekend: domenica 3 siete a Valparaíso e sabato 2 arrivate nel pomeriggio. Ci sta solo se sabato atterrate in orario e avete energie, perché è nel Barrio Franklin, metro Franklin, una decina di minuti dal centro."
     },
     {
       titolo: "Bocanáriz",
-      fattibile: "si",
+      fattibile: "forse",
       citazione: "Per bere e fare una buona degustazione.",
-      nota: "Wine bar in Lastarria 276, la domenica aperto 17:30–22: chiude bene il giro, che finisce proprio a Lastarria. Prenotate un tavolo."
+      nota: "Wine bar in Lastarria 276, la domenica aperto 17:30–22: se rientrate da Valparaíso entro le 20, è un bel modo di chiudere la gita, a due passi dall'alloggio. Prenotate un tavolo. In alternativa provate lunedì 4 sera, controllando l'orario."
     },
     {
       titolo: "Chipe Libre",
@@ -826,24 +842,24 @@ const GIUSEPPE = {
   ],
   10: [
     {
-      titolo: "Viña Aquitania",
-      fattibile: "si",
-      citazione: "Stai dentro i vigneti attaccato alle montagne. Anche qui devi prenotare.",
-      nota: "Le visite si fanno solo dal lunedì al venerdì: oggi è l'unico giorno utile del viaggio. Prenotate il tour su aquitania.cl e andateci in mattinata o nel primo pomeriggio."
-    },
-    {
       titolo: "Stelle nel Cajón del Maipo",
       fattibile: "si",
       citazione: "Dato che a Cecilia piacevano le stelle, vedi se fanno ancora osservazioni. Un'oretta da Santiago, molto fico.",
-      nota: "Si fanno ancora, e stasera la luna è quasi nuova: cielo buio. Abbinata alla cantina (è dalla stessa parte, verso le Ande) fa una giornata completa. Il volo del 5 parte alle 21, quindi potete rientrare tardi. Prenotate un tour con transfer."
+      nota: "Si fanno ancora, e stasera la luna è quasi nuova: cielo buio. Dopo il giro in città, il tour con transfer vi passa a prendere nel tardo pomeriggio o in serata. Il volo del 5 parte alle 21, quindi potete rientrare tardi."
     }
   ],
   11: [
     {
-      titolo: "Barrio Italia",
+      titolo: "Viña Aquitania",
       fattibile: "si",
+      citazione: "Stai dentro i vigneti attaccato alle montagne. Anche qui devi prenotare.",
+      nota: "Le visite si fanno solo dal lunedì al venerdì. Il 4 ora è dedicato a Santiago città, quindi il giorno buono è martedì 5 in mattinata: prenotate il tour su aquitania.cl e rientrate in centro per pranzo, con tutto il tempo per l'aeroporto."
+    },
+    {
+      titolo: "Barrio Italia",
+      fattibile: "forse",
       citazione: "Se volete prendervela con calma, un pomeriggio Barrio Italia: case e bar carini.",
-      nota: "Ideale stamattina, prima dell'aeroporto: case basse, cortili con negozi di design e caffè, a pochi minuti di metro dal centro."
+      nota: "Alternativa alla cantina, oppure per il primo pomeriggio se rientrate presto: case basse, cortili con negozi di design e caffè, a pochi minuti di metro dal centro."
     },
     {
       titolo: "Murales di San Miguel",
@@ -853,3 +869,4 @@ const GIUSEPPE = {
     }
   ]
 };
+ 
