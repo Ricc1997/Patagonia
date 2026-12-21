@@ -429,8 +429,8 @@ const TRIP = {
       country: "CL",
       dateLabel: "domenica 3 gennaio",
       tabLabel: "3 gen",
-      title: "Valparaíso e Viña del Mar",
-      location: "Santiago → Valparaíso → Viña del Mar",
+      title: "Santiago del Cile",
+      location: "Santiago",
       icon: "city",
       overnight: "Santiago (2)",
       stay: {
@@ -440,73 +440,7 @@ const TRIP = {
         periodo: "2 → 5 gennaio · 3 notti",
         note: "Self check-in con tastierino, portineria 24/7"
       },
-      intro: "Gita in giornata sulla costa del Pacifico: Valparaíso, la città dei cerros colorati, e la vicina Viña del Mar, città giardino sul mare. Rientro a Santiago la sera.",
-      activities: [
-        {
-          title: "Bus Santiago → Valparaíso",
-          desc: "Circa 1h40–2h di bus (Turbus o Pullman) dal Terminal Alameda o dal Terminal Pajaritos, con corse molto frequenti. Comprate andata e ritorno: il rientro lo potete fare anche da Viña del Mar."
-        },
-        {
-          title: "Cerro Concepción e Cerro Alegre",
-          desc: "Il cuore di Valparaíso, patrimonio UNESCO: case di lamiera colorate, scalinate, murales ovunque e belvedere sulla baia come il Paseo Gervasoni e il Paseo Atkinson. Si sale con gli ascensores, le storiche funicolari (Ascensor Concepción o Reina Victoria)."
-        },
-        {
-          title: "La Sebastiana",
-          desc: "La casa di Pablo Neruda sul Cerro Bellavista, piena di oggetti strani e con una vista spettacolare sul porto. La domenica è aperta (chiude il lunedì): ottimo giorno per vederla."
-        },
-        {
-          title: "Plaza Sotomayor e Muelle Prat",
-          desc: "La piazza del porto con il monumento agli Eroi di Iquique e, a due passi, il molo da cui partono i giri in barca nella baia tra navi e leoni marini."
-        },
-        {
-          title: "Viña del Mar",
-          desc: "Da Valparaíso si arriva in 20–25 minuti con il Metro Valparaíso (treno costiero) o in micro. Da vedere: il Reloj de Flores, il lungomare con le spiagge, il Castillo Wulff sugli scogli e il Palacio Vergara nella Quinta Vergara."
-        }
-      ],
-      tips: [
-        {
-          tipo: "pratico",
-          testo: "È domenica e il metro di Santiago apre solo alle 9:00: se volete partire presto, prendete un taxi o un Uber fino al terminal dei bus. Partendo verso le 8:30–9 avete tutta la giornata sulla costa."
-        },
-        {
-          tipo: "avviso",
-          testo: "A Valparaíso restate sui cerros turistici (Concepción, Alegre, Bellavista) e nella zona del porto di giorno: la parte bassa intorno al terminal e alcune vie del Barrio Puerto sono segnalate per borseggi. Telefono in tasca e zaino davanti."
-        },
-        {
-          tipo: "pratico",
-          testo: "Sulla costa la mattina c'è spesso la nebbia (camanchaca) e fa molto più fresco che a Santiago: portate una felpa o un antivento, anche se a Santiago ci sono 30 gradi."
-        },
-        {
-          tipo: "mangiare",
-          testo: "A Valparaíso pranzo di pesce: ceviche, chupe de mariscos o empanadas di frutti di mare. Sul Cerro Concepción ci sono molti ristoranti con terrazza sulla baia, prenotate se potete."
-        },
-        {
-          tipo: "chicca",
-          testo: "La Valle di Casablanca, zona di cantine per i bianchi, è a metà strada lungo la Ruta 68: se un giorno tornerete in auto, è la tappa perfetta tra Santiago e la costa."
-        },
-        {
-          tipo: "pianoB",
-          testo: "Se siete stanchi, saltate Viña del Mar: Valparaíso da sola riempie bene la giornata, e il bus di ritorno parte direttamente da lì."
-        }
-      ]
-    },
-    {
-      day: 10,
-      country: "CL",
-      dateLabel: "lunedì 4 gennaio",
-      tabLabel: "4 gen",
-      title: "Santiago del Cile",
-      location: "Santiago",
-      icon: "city",
-      overnight: "Santiago (3)",
-      stay: {
-        nome: "Monolocale con terrazza",
-        zona: "Casco Histórico, vicino al Cerro Santa Lucía",
-        url: "https://www.airbnb.it/rooms/1528934932051358154",
-        periodo: "2 → 5 gennaio · 3 notti",
-        note: "Self check-in con tastierino, portineria 24/7"
-      },
-      intro: "Visita completa della città (spostata dal 3, giorno della gita sulla costa). La sera, se ve la sentite, le stelle nel Cajón del Maipo.",
+      intro: "Visita completa della città, il giorno dopo l'arrivo: niente spostamenti lunghi. La sera, se ve la sentite, le stelle nel Cajón del Maipo.",
       activities: [
         { title: "Chiesa di San Francesco", desc: "" },
         { title: "Fermata metro Universidad de Chile", desc: "Street art nella metropolitana." },
@@ -520,13 +454,13 @@ const TRIP = {
         {
           title: "Stelle nel Cajón del Maipo",
           daGiuseppe: true,
-          desc: "Osservazione astronomica nella valle del Maipo, circa un'ora da Santiago. In estate i tour partono nel tardo pomeriggio o in serata e rientrano a notte fonda: si prenota con un operatore che fa anche il transfer. Facoltativa, dopo il giro in città."
+          desc: "Osservazione astronomica nella valle del Maipo, circa un'ora da Santiago. In estate i tour partono nel tardo pomeriggio o in serata e rientrano a notte fonda: si prenota con un operatore che fa anche il transfer. Facoltativa, dopo il giro in città: il giorno dopo la gita a Valparaíso parte con calma."
         }
       ],
       tips: [
         {
-          tipo: "avviso",
-          testo: "È lunedì e molti musei di Santiago chiudono proprio quel giorno (il Museo de la Memoria è confermato chiuso il lunedì). Il giro di oggi è quasi tutto all'aperto, quindi regge; i musei, se vi interessano, si recuperano martedì 5."
+          tipo: "pratico",
+          testo: "È domenica e il metro apre più tardi: la Linea 1, quella del centro storico, parte solo dalle 9:00. Per fortuna l'alloggio è in pieno centro e le prime tappe si fanno a piedi."
         },
         {
           tipo: "pratico",
@@ -542,7 +476,73 @@ const TRIP = {
         },
         {
           tipo: "pianoB",
-          testo: "Controllate l'orario della funicolare del Cerro San Cristóbal, che il lunedì può aprire più tardi: se è chiusa o c'è troppa fila, ripiegate sul Cerro Santa Lucía, più piccolo ma con una vista comunque bella."
+          testo: "La domenica il Cerro San Cristóbal è pieno di santiaghini: se c'è troppa fila alla funicolare, ripiegate sul più piccolo Cerro Santa Lucía, di solito più tranquillo e con una vista comunque bella."
+        }
+      ]
+    },
+    {
+      day: 10,
+      country: "CL",
+      dateLabel: "lunedì 4 gennaio",
+      tabLabel: "4 gen",
+      title: "Valparaíso e Viña del Mar",
+      location: "Santiago → Valparaíso → Viña del Mar",
+      icon: "city",
+      overnight: "Santiago (3)",
+      stay: {
+        nome: "Monolocale con terrazza",
+        zona: "Casco Histórico, vicino al Cerro Santa Lucía",
+        url: "https://www.airbnb.it/rooms/1528934932051358154",
+        periodo: "2 → 5 gennaio · 3 notti",
+        note: "Self check-in con tastierino, portineria 24/7"
+      },
+      intro: "Gita in giornata sulla costa del Pacifico: Valparaíso, la città dei cerros colorati, e la vicina Viña del Mar, città giardino sul mare. Rientro a Santiago la sera. È lunedì, quando molti musei chiudono: una giornata all'aperto è proprio quella giusta.",
+      activities: [
+        {
+          title: "Bus Santiago → Valparaíso",
+          desc: "Circa 1h40–2h di bus (Turbus o Pullman) dal Terminal Alameda, con corse molto frequenti. Dall'alloggio ci si arriva con la Linea 1 del metro: da Santa Lucía a Universidad de Santiago, pochi minuti. Comprate andata e ritorno: il rientro lo potete fare anche da Viña del Mar."
+        },
+        {
+          title: "Cerro Concepción e Cerro Alegre",
+          desc: "Il cuore di Valparaíso, patrimonio UNESCO: case di lamiera colorate, scalinate, murales ovunque e belvedere sulla baia come il Paseo Gervasoni e il Paseo Atkinson. Si sale con gli ascensores, le storiche funicolari (Ascensor Concepción o Reina Victoria)."
+        },
+        {
+          title: "Museo a Cielo Abierto (Cerro Bellavista)",
+          desc: "Un percorso di murales lungo le scale e le viuzze del Cerro Bellavista, all'aperto e sempre visitabile. Lì sopra c'è La Sebastiana, la casa di Pablo Neruda, che però il lunedì è chiusa: la si vede solo da fuori."
+        },
+        {
+          title: "Plaza Sotomayor e Muelle Prat",
+          desc: "La piazza del porto con il monumento agli Eroi di Iquique e, a due passi, il molo da cui partono i giri in barca nella baia tra navi e leoni marini."
+        },
+        {
+          title: "Viña del Mar",
+          desc: "Da Valparaíso si arriva in 20–25 minuti con il Metro Valparaíso (treno costiero) o in micro. Da vedere: il Reloj de Flores, il lungomare con le spiagge, il Castillo Wulff sugli scogli e il Palacio Vergara nella Quinta Vergara."
+        }
+      ],
+      tips: [
+        {
+          tipo: "pratico",
+          testo: "È lunedì, quindi il metro apre presto: partendo dall'alloggio verso le 8 siete sul bus entro le 8:30–9 e avete tutta la giornata sulla costa."
+        },
+        {
+          tipo: "avviso",
+          testo: "A Valparaíso restate sui cerros turistici (Concepción, Alegre, Bellavista) e nella zona del porto di giorno: la parte bassa intorno al terminal e alcune vie del Barrio Puerto sono segnalate per borseggi. Telefono in tasca e zaino davanti."
+        },
+        {
+          tipo: "pratico",
+          testo: "Sulla costa la mattina c'è spesso la nebbia (camanchaca) e fa molto più fresco che a Santiago: portate una felpa o un antivento, anche se a Santiago ci sono 30 gradi."
+        },
+        {
+          tipo: "mangiare",
+          testo: "A Valparaíso pranzo di pesce: ceviche, chupe de mariscos o empanadas di frutti di mare. Sul Cerro Concepción ci sono molti ristoranti con terrazza sulla baia; di lunedì qualcuno è chiuso, quindi controllate prima su Google Maps."
+        },
+        {
+          tipo: "chicca",
+          testo: "La Valle di Casablanca, zona di cantine per i bianchi, è a metà strada lungo la Ruta 68: se un giorno tornerete in auto, è la tappa perfetta tra Santiago e la costa."
+        },
+        {
+          tipo: "pianoB",
+          testo: "Se siete stanchi, saltate Viña del Mar: Valparaíso da sola riempie bene la giornata, e il bus di ritorno parte direttamente da lì."
         }
       ]
     },
@@ -823,29 +823,27 @@ const GIUSEPPE = {
   9: [
     {
       titolo: "Persa Víctor Manuel",
-      fattibile: "no",
+      fattibile: "forse",
       citazione: "Mercato al coperto che vende di tutto: vintage, vinili, street art, musica, da mangiare. Ma apre solo il weekend.",
-      nota: "Apre solo il weekend: domenica 3 siete a Valparaíso e sabato 2 arrivate nel pomeriggio. Ci sta solo se sabato atterrate in orario e avete energie, perché è nel Barrio Franklin, metro Franklin, una decina di minuti dal centro."
+      nota: "Oggi è domenica, l'unico giorno buono (sabato 2 arrivate nel pomeriggio). È nel Barrio Franklin, metro Franklin, una decina di minuti dal centro. La giornata però è già piena: andateci in mattinata appena apre il metro (9:00) e accorciate il giro dei monumenti."
     },
     {
       titolo: "Bocanáriz",
-      fattibile: "forse",
+      fattibile: "si",
       citazione: "Per bere e fare una buona degustazione.",
-      nota: "Wine bar in Lastarria 276, la domenica aperto 17:30–22: se rientrate da Valparaíso entro le 20, è un bel modo di chiudere la gita, a due passi dall'alloggio. Prenotate un tavolo. In alternativa provate lunedì 4 sera, controllando l'orario."
+      nota: "Wine bar in Lastarria 276, la domenica aperto 17:30–22: chiude bene il giro, che finisce proprio a Lastarria. Prenotate un tavolo. Se stasera fate le stelle, spostatelo a lunedì 4 al rientro da Valparaíso, controllando l'orario."
     },
     {
       titolo: "Chipe Libre",
       fattibile: "no",
       citazione: "Io quando vado mi fermo sempre da Chipe Libre. Bono.",
       nota: "Il bar del pisco in Lastarria 282 risulta chiuso definitivamente. Il pisco sour lo bevete comunque da Bocanáriz, due porte più in là."
-    }
-  ],
-  10: [
+    },
     {
       titolo: "Stelle nel Cajón del Maipo",
       fattibile: "si",
       citazione: "Dato che a Cecilia piacevano le stelle, vedi se fanno ancora osservazioni. Un'oretta da Santiago, molto fico.",
-      nota: "Si fanno ancora, e stasera la luna è quasi nuova: cielo buio. Dopo il giro in città, il tour con transfer vi passa a prendere nel tardo pomeriggio o in serata. Il volo del 5 parte alle 21, quindi potete rientrare tardi."
+      nota: "Si fanno ancora, e in questi giorni la luna è calante e vicina alla fase nuova: cielo buio. Dopo il giro in città, il tour con transfer vi passa a prendere nel tardo pomeriggio o in serata. Meglio oggi che domani sera, dopo la gita a Valparaíso."
     }
   ],
   11: [
@@ -853,7 +851,7 @@ const GIUSEPPE = {
       titolo: "Viña Aquitania",
       fattibile: "si",
       citazione: "Stai dentro i vigneti attaccato alle montagne. Anche qui devi prenotare.",
-      nota: "Le visite si fanno solo dal lunedì al venerdì. Il 4 ora è dedicato a Santiago città, quindi il giorno buono è martedì 5 in mattinata: prenotate il tour su aquitania.cl e rientrate in centro per pranzo, con tutto il tempo per l'aeroporto."
+      nota: "Le visite si fanno solo dal lunedì al venerdì. Il 4 siete a Valparaíso, quindi il giorno buono è martedì 5 in mattinata: prenotate il tour su aquitania.cl e rientrate in centro per pranzo, con tutto il tempo per l'aeroporto."
     },
     {
       titolo: "Barrio Italia",
