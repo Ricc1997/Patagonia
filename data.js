@@ -399,8 +399,11 @@ const TRIP = {
         periodo: "2 → 5 gennaio · 3 notti",
         note: "Self check-in con tastierino, portineria 24/7"
       },
-      intro: "Prima passeggiata in città all'arrivo.",
-      activities: [],
+      intro: "Atterraggio alle 14:05: verso le 16 siete in centro. Il pomeriggio e la sera bastano per le tappe vicine all'alloggio, così il 3 resta per il resto della città.",
+      activities: [
+        { title: "Cerro Santa Lucía", desc: "Parco collinare a due passi dall'alloggio, nel bel mezzo del traffico metropolitano: scalinate, viuzze in pietra tra due forti, una chiesa, fontane, monumenti e punti panoramici sulla città e sulle Ande. Chiude verso sera: controllate l'orario e salite appena posate le valigie." },
+        { title: "Barrio Lastarria / Bellavista", desc: "Quartiere bohémien con strade colorate, street art e locali, a pochi minuti a piedi: perfetto per l'aperitivo e la prima cena. Il sole tramonta verso le 21, quindi la luce dura a lungo." }
+      ],
       tips: [
         {
           tipo: "pratico",
@@ -440,7 +443,7 @@ const TRIP = {
         periodo: "2 → 5 gennaio · 3 notti",
         note: "Self check-in con tastierino, portineria 24/7"
       },
-      intro: "Visita completa della città, il giorno dopo l'arrivo: niente spostamenti lunghi. La sera, se ve la sentite, le stelle nel Cajón del Maipo.",
+      intro: "Il resto della città, tutto a piedi o con poche fermate di metro: centro storico la mattina, Cerro San Cristóbal il pomeriggio. La sera, se ve la sentite, le stelle nel Cajón del Maipo.",
       activities: [
         { title: "Chiesa di San Francesco", desc: "" },
         { title: "Fermata metro Universidad de Chile", desc: "Street art nella metropolitana." },
@@ -448,9 +451,7 @@ const TRIP = {
         { title: "Plaza de Armas", desc: "Il cuore di Santiago, a scacchiera, con parco verde centrale e architettura coloniale." },
         { title: "Cattedrale di Santiago", desc: "" },
         { title: "Mercado Central", daGiuseppe: true, desc: "Il mercato del pesce sotto la grande struttura in ferro del 1872: turistico, ma secondo Giuseppe ci sta visitarlo. Il posto giusto per assaggiare ceviche e frutti di mare a pranzo; tenete d'occhio telefono e portafoglio." },
-        { title: "Cerro Santa Lucía", desc: "Parco collinare nel bel mezzo del traffico metropolitano: scalinate, viuzze in pietra tra due forti, una chiesa, fontane, monumenti e punti panoramici sulla città e sulle Ande." },
-        { title: "Cerro San Cristóbal", desc: "" },
-        { title: "Barrio Lastarria / Bellavista", desc: "Quartiere bohémien con strade colorate, street art e locali." },
+        { title: "Cerro San Cristóbal", desc: "La collina più alta della città, con la statua della Vergine in cima: si sale con la funicolare da Bellavista e si scende con la teleferica. La vista migliore su Santiago e sulle Ande." },
         {
           title: "Stelle nel Cajón del Maipo",
           daGiuseppe: true,
@@ -476,7 +477,7 @@ const TRIP = {
         },
         {
           tipo: "pianoB",
-          testo: "La domenica il Cerro San Cristóbal è pieno di santiaghini: se c'è troppa fila alla funicolare, ripiegate sul più piccolo Cerro Santa Lucía, di solito più tranquillo e con una vista comunque bella."
+          testo: "La domenica il Cerro San Cristóbal è pieno di santiaghini: se c'è troppa fila alla funicolare, salite a piedi dal sentiero di Pío Nono (circa 45 minuti) o accontentatevi della vista dal Cerro Santa Lucía della sera prima."
         }
       ]
     },
@@ -552,43 +553,46 @@ const TRIP = {
       dateLabel: "martedì 5 gennaio",
       tabLabel: "5 gen",
       title: "Rientro",
-      location: "Santiago → Milano",
+      location: "Santiago → Londra → Milano",
       icon: "flight",
       flight: {
-        route: "Santiago (SCL) → Milano (MXP)",
-        depart: "21:00 del 5 gennaio",
-        arrive: "18:25 del 6 gennaio"
+        route: "Santiago (SCL) → Londra Heathrow (LHR) → Milano Linate (LIN)",
+        carrier: "scalo a Heathrow: arrivo 6:35, ripartenza 10:30 del 6 gennaio",
+        depart: "13:15 del 5 gennaio",
+        arrive: "13:35 del 6 gennaio"
       },
       overnight: null,
-      intro: "Mattinata e primo pomeriggio liberi, poi volo di rientro. Arrivo a Milano il 6 gennaio. È martedì: la mattina giusta per la cantina tra i vigneti e le Ande.",
+      intro: "Ultima colazione a Santiago e poi subito in aeroporto: il volo per Londra parte alle 13:15. Scalo a Heathrow la mattina del 6 e arrivo a Milano Linate alle 13:35.",
       activities: [
         {
-          title: "Viña Aquitania",
-          daGiuseppe: true,
-          desc: "Cantina a Peñalolén, con i vigneti attaccati alla Cordigliera, circa 40 minuti dal centro in taxi o Uber. Visite e degustazioni solo da lunedì a venerdì (10–18), su prenotazione: prendete un turno in mattinata, così nel primo pomeriggio siete liberi per l'aeroporto.",
-          link: { label: "aquitania.cl", url: "https://aquitania.cl" }
+          title: "Check-out e partenza per l'aeroporto",
+          desc: "Uscite dall'alloggio verso le 9:30. L'aeroporto è a circa 17 km dal centro (30–45 minuti in taxi o Uber, di più con il traffico), e per un volo intercontinentale conviene essere al banco tre ore prima."
+        },
+        {
+          title: "Scalo a Londra Heathrow",
+          desc: "Arrivo alle 6:35 del 6 gennaio e volo per Linate alle 10:30: quasi quattro ore, abbastanza per il cambio di terminal e una colazione con calma."
         }
       ],
       tips: [
         {
           tipo: "pratico",
-          testo: "È martedì: i musei chiusi il lunedì riaprono. Se preferite il Museo de la Memoria o il Museo Chileno de Arte Precolombino alla cantina, questa è la mattina per recuperarli."
+          testo: "Preparate le valigie la sera del 4, al rientro da Valparaíso: la mattina del 5 c'è solo il tempo per colazione e check-out."
         },
         {
           tipo: "pratico",
-          testo: "L'aeroporto è a circa 17 km dal centro. Per un volo internazionale alle 21:00 partite dal centro nel primo pomeriggio: tra traffico, check-in e controlli il margine serve tutto."
+          testo: "A Heathrow potreste dover cambiare terminal: seguite i cartelli \"Flight Connections\" (viola), senza uscire dall'aeroporto. Ci sono i controlli di sicurezza da rifare, quindi liquidi di nuovo nel sacchetto."
         },
         {
-          tipo: "chicca",
-          testo: "Chiedete all'alloggio di tenervi i bagagli dopo il check-out: vi libera la mattina per un ultimo giro senza trascinare le valigie."
+          tipo: "avviso",
+          testo: "Chi resta in area transiti a Heathrow finora non ha bisogno dell'ETA britannico (l'autorizzazione elettronica per entrare nel Regno Unito), ma l'esenzione era stata presentata come temporanea: controllate su gov.uk qualche giorno prima di partire."
+        },
+        {
+          tipo: "pratico",
+          testo: "Se il bagaglio è registrato fino a Linate lo ritirate a Milano; chiedetelo comunque al check-in a Santiago, così non avete sorprese allo scalo."
         },
         {
           tipo: "mangiare",
-          testo: "Per l'ultimo pasto restate semplici: un completo o un'empanada da un chiosco del centro è il modo più cileno di chiudere il viaggio."
-        },
-        {
-          tipo: "pianoB",
-          testo: "Se il caldo di gennaio si fa sentire nel pomeriggio, un caffè con aria condizionata a Lastarria o Bellavista è il posto giusto per aspettare il transfer."
+          testo: "Ultima colazione cilena: un café con leche e una marraqueta (il pane croccante locale) con palta, l'avocado schiacciato, al bar sotto casa."
         }
       ]
     }
@@ -632,7 +636,7 @@ const DOCS = {
     {
       gruppo: "Viaggio",
       voci: [
-        "Carte d'imbarco dei 4 voli: Roma–Buenos Aires, Buenos Aires–El Calafate, Puerto Natales–Santiago, Santiago–Milano",
+        "Carte d'imbarco dei 5 voli: Roma–Buenos Aires, Buenos Aires–El Calafate, Puerto Natales–Santiago, Santiago–Londra, Londra–Milano Linate",
         "Conferme dei 4 alloggi Airbnb (nell'app ogni giornata ha il link)",
         "Ingresso a Torres del Paine comprato su pasesparques.cl — basta mostrarlo dal telefono",
         "Biglietti bus: El Calafate–Puerto Natales e quelli per i parchi",
@@ -831,7 +835,7 @@ const GIUSEPPE = {
       titolo: "Bocanáriz",
       fattibile: "si",
       citazione: "Per bere e fare una buona degustazione.",
-      nota: "Wine bar in Lastarria 276, la domenica aperto 17:30–22: chiude bene il giro, che finisce proprio a Lastarria. Prenotate un tavolo. Se stasera fate le stelle, spostatelo a lunedì 4 al rientro da Valparaíso, controllando l'orario."
+      nota: "Wine bar in Lastarria 276, la domenica aperto 17:30–22: chiude bene il giro, scendendo dal San Cristóbal verso casa. Prenotate un tavolo. Se stasera fate le stelle, spostatelo a lunedì 4 al rientro da Valparaíso, controllando l'orario."
     },
     {
       titolo: "Chipe Libre",
@@ -849,21 +853,21 @@ const GIUSEPPE = {
   11: [
     {
       titolo: "Viña Aquitania",
-      fattibile: "si",
+      fattibile: "no",
       citazione: "Stai dentro i vigneti attaccato alle montagne. Anche qui devi prenotare.",
-      nota: "Le visite si fanno solo dal lunedì al venerdì. Il 4 siete a Valparaíso, quindi il giorno buono è martedì 5 in mattinata: prenotate il tour su aquitania.cl e rientrate in centro per pranzo, con tutto il tempo per l'aeroporto."
+      nota: "Le visite si fanno solo dal lunedì al venerdì, dalle 10. Il 3 è domenica, il 4 siete a Valparaíso e il 5 il volo parte alle 13:15, quindi non resta una mattina utile. Si potrebbe fare solo sacrificando una parte della gita sulla costa."
     },
     {
       titolo: "Barrio Italia",
-      fattibile: "forse",
+      fattibile: "no",
       citazione: "Se volete prendervela con calma, un pomeriggio Barrio Italia: case e bar carini.",
-      nota: "Alternativa alla cantina, oppure per il primo pomeriggio se rientrate presto: case basse, cortili con negozi di design e caffè, a pochi minuti di metro dal centro."
+      nota: "Con il volo alle 13:15 la mattina del 5 se ne va tra colazione e aeroporto. Se vi attira, incastratelo il 3 pomeriggio al posto del Cerro San Cristóbal, ma la giornata è già piena: case basse, cortili con negozi di design e caffè, a pochi minuti di metro dal centro."
     },
     {
       titolo: "Murales di San Miguel",
-      fattibile: "forse",
+      fattibile: "no",
       citazione: "In alternativa il quartiere San Miguel, pieno di murales molto fichi.",
-      nota: "È il Museo a Cielo Abierto, metro Departamental (linea 2), circa 20 minuti dal centro: alternativa a Barrio Italia, da fare di giorno. Si può fare anche sabato 2 pomeriggio, se arrivate presto."
+      nota: "È il Museo a Cielo Abierto, metro Departamental (linea 2), circa 20 minuti dal centro: alternativa a Barrio Italia, da fare di giorno. Con il volo del 5 alle 13:15 non ci sta più, a meno di sacrificare qualcosa il 3."
     }
   ]
 };
