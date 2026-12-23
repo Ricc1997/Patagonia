@@ -5,7 +5,7 @@
 // I tipi di tip sono: pratico, chicca, mangiare, pianoB, avviso.
 // I consigli dell'amico Giuseppe stanno a parte, nella costante GIUSEPPE in
 // fondo al file; le tappe suggerite da lui hanno daGiuseppe: true.
- 
+
 const TRIP = {
   title: "Patagonia",
   subtitle: "Buenos Aires · El Calafate · Puerto Natales · Santiago",
@@ -443,19 +443,37 @@ const TRIP = {
         periodo: "2 → 5 gennaio · 3 notti",
         note: "Self check-in con tastierino, portineria 24/7"
       },
-      intro: "Il resto della città, tutto a piedi o con poche fermate di metro: centro storico la mattina, Cerro San Cristóbal il pomeriggio. La sera, se ve la sentite, le stelle nel Cajón del Maipo.",
+      intro: "Giornata piena ma tutta in città: la mattina il centro storico a piedi, pranzo al Mercado Central, primo pomeriggio al Museo de la Memoria e, a fine giornata, il Cerro San Cristóbal al tramonto. Gli orari sono indicativi.",
       activities: [
-        { title: "Chiesa di San Francesco", desc: "" },
-        { title: "Fermata metro Universidad de Chile", desc: "Street art nella metropolitana." },
-        { title: "Palacio La Moneda", desc: "Palazzo presidenziale." },
-        { title: "Plaza de Armas", desc: "Il cuore di Santiago, a scacchiera, con parco verde centrale e architettura coloniale." },
-        { title: "Cattedrale di Santiago", desc: "" },
-        { title: "Mercado Central", daGiuseppe: true, desc: "Il mercato del pesce sotto la grande struttura in ferro del 1872: turistico, ma secondo Giuseppe ci sta visitarlo. Il posto giusto per assaggiare ceviche e frutti di mare a pranzo; tenete d'occhio telefono e portafoglio." },
-        { title: "Cerro San Cristóbal", desc: "La collina più alta della città, con la statua della Vergine in cima: si sale con la funicolare da Bellavista e si scende con la teleferica. La vista migliore su Santiago e sulle Ande." },
         {
-          title: "Stelle nel Cajón del Maipo",
-          daGiuseppe: true,
-          desc: "Osservazione astronomica nella valle del Maipo, circa un'ora da Santiago. In estate i tour partono nel tardo pomeriggio o in serata e rientrano a notte fonda: si prenota con un operatore che fa anche il transfer. Facoltativa, dopo il giro in città: il giorno dopo la gita a Valparaíso parte con calma."
+          title: "Chiesa di San Francesco · 9:30",
+          desc: "Sull'Alameda, a 10 minuti a piedi dall'alloggio. È la chiesa più antica di Santiago (fine '500), sopravvissuta a tutti i terremoti: muri spessi, soffitto in legno a cassettoni e un piccolo chiostro. Di domenica c'è messa: entrate in silenzio tra una funzione e l'altra. Circa 20 minuti."
+        },
+        {
+          title: "Murales della metro Universidad de Chile · 10:00",
+          desc: "A 2 minuti a piedi dalla chiesa, scendete nella stazione: lungo l'atrio c'è il grande murale \"Memoria visual de una nación\" di Mario Toral, un racconto per immagini della storia del Cile. Circa 15 minuti."
+        },
+        {
+          title: "Palacio de La Moneda · 10:30",
+          desc: "Il palazzo presidenziale, bombardato durante il golpe dell'11 settembre 1973, quando morì Salvador Allende: un buon prologo al Museo de la Memoria del pomeriggio. Si vede dall'esterno, da Plaza de la Constitución (davanti) e dalla piazza sull'Alameda (dietro), dove c'è la statua di Allende. 5 minuti a piedi dalla metro. Circa 30 minuti."
+        },
+        {
+          title: "Plaza de Armas e Cattedrale · 11:15",
+          desc: "Dieci minuti a piedi verso nord lungo il pedonale Paseo Ahumada. La piazza dove Pedro de Valdivia fondò la città nel 1541: palme, pittori di strada, giocatori di scacchi e attorno il Palacio de la Real Audiencia, la Posta Central e la Cattedrale Metropolitana, neoclassica, con un interno ricco di altari e argenti. Anche qui la domenica ci sono le messe. Circa 45 minuti in tutto."
+        },
+        { title: "Pranzo al Mercado Central · 12:30", daGiuseppe: true, desc: "5 minuti a piedi da Plaza de Armas. Il mercato del pesce sotto la grande struttura in ferro del 1872: turistico, ma secondo Giuseppe ci sta visitarlo. Il posto giusto per ceviche, caldillo de congrio o paila marina. La domenica chiude presto, verso le 17, quindi a pranzo è perfetto. Tenete d'occhio telefono e portafoglio. Circa un'ora." },
+        {
+          title: "Museo de la Memoria y los Derechos Humanos · 14:00",
+          desc: "Racconta la dittatura di Pinochet (1973–1990) con foto, video, lettere e testimonianze, ed è uno dei luoghi più intensi della città. Dalla stazione Plaza de Armas, Linea 5 fino a Quinta Normal (3 fermate, circa 10 minuti); l'uscita della metro porta direttamente al museo. Ingresso gratuito, aperto da martedì a domenica 10–18 (ultimo ingresso 17:30). Calcolate circa 2 ore.",
+          link: { label: "mmdh.cl", url: "https://mmdh.cl/visitanos" }
+        },
+        {
+          title: "Cerro San Cristóbal · 16:45",
+          desc: "Da Quinta Normal, Linea 5 diretta fino a Baquedano (circa 15 minuti), poi 10 minuti a piedi attraversando il fiume Mapocho fino alla stazione della funicolare in fondo a calle Pío Nono, a Bellavista. In cima la statua bianca della Vergine e la vista più bella su Santiago e sulle Ande. Funicolare e teleferico la domenica vanno fino alle 19:45: si può salire in funicolare e scendere in teleferico verso Providencia. Circa un'ora e mezza."
+        },
+        {
+          title: "Serata a Bellavista o Lastarria",
+          desc: "Scendendo dalla funicolare siete già a Bellavista; Lastarria è dall'altra parte del fiume, a 10 minuti a piedi, e da lì l'alloggio è a due passi. Per un bicchiere di vino cileno c'è il Bocanáriz, consigliato da Giuseppe."
         }
       ],
       tips: [
@@ -468,8 +486,8 @@ const TRIP = {
           testo: "In Plaza de Armas e al Mercado Central attenzione a borseggi e telefoni lasciati sul tavolo: sono gli episodi più segnalati verso i turisti in città."
         },
         {
-          tipo: "chicca",
-          testo: "Alla fermata metro Universidad de Chile scendete anche solo per i murales sulla storia di Santiago: quasi tutti passano dritti verso l'uscita senza alzare lo sguardo."
+          tipo: "avviso",
+          testo: "Il Museo de la Memoria è gratuito ma l'ingresso è in ordine di arrivo, con posti limitati: arrivate verso le 14 e non più tardi delle 15:30. Il lunedì è chiuso, quindi oggi è l'unico giorno utile."
         },
         {
           tipo: "mangiare",
@@ -477,7 +495,7 @@ const TRIP = {
         },
         {
           tipo: "pianoB",
-          testo: "La domenica il Cerro San Cristóbal è pieno di santiaghini: se c'è troppa fila alla funicolare, salite a piedi dal sentiero di Pío Nono (circa 45 minuti) o accontentatevi della vista dal Cerro Santa Lucía della sera prima."
+          testo: "Se siete in ritardo, il pezzo da tagliare è il Cerro San Cristóbal: la domenica è pieno di santiaghini e la fila alla funicolare può essere lunga. La vista dal Cerro Santa Lucía della sera prima vi consola, e così arrivate prima a cena."
         }
       ]
     },
@@ -598,23 +616,23 @@ const TRIP = {
     }
   ]
 };
- 
+
 // ---------------------------------------------------------------------------
 // Sezione "Documenti": SOLO informazioni non sensibili.
 // Il sito è pubblico, quindi qui non vanno MAI numeri di passaporto, numeri di
 // polizza, codici di prenotazione o scansioni di documenti.
 // ---------------------------------------------------------------------------
- 
+
 const DOCS = {
   titolo: "Documenti utili",
   intro: "Cosa portare, come averlo anche senza rete e chi chiamare se qualcosa va storto. I file veri (passaporti, polizza, biglietti) restano sul vostro Drive e sul telefono: qui c'è solo il promemoria.",
- 
+
   drive: {
     nome: "Cartella Drive del viaggio",
     desc: "Passaporti, polizza e biglietti. Privata: si apre solo con i vostri account.",
     url: "https://drive.google.com/drive/folders/1lcRHVWD64crH_emox1QsztaCWge5n8SB"
   },
- 
+
   checklist: [
     {
       gruppo: "Identità",
@@ -652,7 +670,7 @@ const DOCS = {
       ]
     }
   ],
- 
+
   offline: {
     titolo: "Come averli davvero offline",
     passi: [
@@ -662,7 +680,7 @@ const DOCS = {
       "Una copia cartacea di passaporto e polizza, divisa tra le due valigie. Il telefono si scarica o si perde."
     ]
   },
- 
+
   contatti: [
     {
       nome: "Consolato Generale d'Italia — Buenos Aires",
@@ -698,7 +716,7 @@ const DOCS = {
       url: "https://www.dovesiamonelmondo.it/"
     }
   ],
- 
+
   link: [
     {
       nome: "Viaggiare Sicuri — Argentina",
@@ -721,16 +739,16 @@ const DOCS = {
       url: "https://www.sag.gob.cl/ambitos-de-accion/productos-de-origen-vegetal-yo-animal-artesanias-y-otros"
     }
   ],
- 
+
   nota: "I numeri di emergenza locali di Argentina e Cile non sono riportati qui perché non è stato possibile verificarli su una fonte ufficiale: li trovate aggiornati sulle schede di Viaggiare Sicuri."
 };
- 
+
 // ---------------------------------------------------------------------------
 // I consigli di Giuseppe, giorno per giorno (la chiave è il numero del giorno).
 // citazione = le sue parole; nota = cosa abbiamo verificato su giorni e orari;
 // fattibile: "si" (ci sta), "forse" (da incastrare o da verificare), "no".
 // ---------------------------------------------------------------------------
- 
+
 const GIUSEPPE = {
   2: [
     {
@@ -827,27 +845,21 @@ const GIUSEPPE = {
   9: [
     {
       titolo: "Persa Víctor Manuel",
-      fattibile: "forse",
+      fattibile: "no",
       citazione: "Mercato al coperto che vende di tutto: vintage, vinili, street art, musica, da mangiare. Ma apre solo il weekend.",
-      nota: "Oggi è domenica, l'unico giorno buono (sabato 2 arrivate nel pomeriggio). È nel Barrio Franklin, metro Franklin, una decina di minuti dal centro. La giornata però è già piena: andateci in mattinata appena apre il metro (9:00) e accorciate il giro dei monumenti."
+      nota: "Oggi è domenica, l'unico giorno buono (sabato 2 arrivate nel pomeriggio). È nel Barrio Franklin, metro Franklin, una decina di minuti dal centro. Con il Museo de la Memoria però la giornata è già piena: ci sta solo rinunciando al Cerro San Cristóbal."
     },
     {
       titolo: "Bocanáriz",
       fattibile: "si",
       citazione: "Per bere e fare una buona degustazione.",
-      nota: "Wine bar in Lastarria 276, la domenica aperto 17:30–22: chiude bene il giro, scendendo dal San Cristóbal verso casa. Prenotate un tavolo. Se stasera fate le stelle, spostatelo a lunedì 4 al rientro da Valparaíso, controllando l'orario."
+      nota: "Wine bar in Lastarria 276, la domenica aperto 17:30–22: chiude bene il giro, scendendo dal San Cristóbal verso casa. Prenotate un tavolo."
     },
     {
       titolo: "Chipe Libre",
       fattibile: "no",
       citazione: "Io quando vado mi fermo sempre da Chipe Libre. Bono.",
       nota: "Il bar del pisco in Lastarria 282 risulta chiuso definitivamente. Il pisco sour lo bevete comunque da Bocanáriz, due porte più in là."
-    },
-    {
-      titolo: "Stelle nel Cajón del Maipo",
-      fattibile: "si",
-      citazione: "Dato che a Cecilia piacevano le stelle, vedi se fanno ancora osservazioni. Un'oretta da Santiago, molto fico.",
-      nota: "Si fanno ancora, e in questi giorni la luna è calante e vicina alla fase nuova: cielo buio. Dopo il giro in città, il tour con transfer vi passa a prendere nel tardo pomeriggio o in serata. Meglio oggi che domani sera, dopo la gita a Valparaíso."
     }
   ],
   11: [
@@ -871,4 +883,3 @@ const GIUSEPPE = {
     }
   ]
 };
- 
